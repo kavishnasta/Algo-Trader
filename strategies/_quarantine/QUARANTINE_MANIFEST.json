@@ -1,0 +1,686 @@
+{
+  "generated": "2026-08-21T12:46:48.779800",
+  "source_report": "report\\output\\walk_forward_results.json",
+  "data_range": {
+    "symbols_processed": 81,
+    "start": "1996-01-26 00:00:00",
+    "end": "2026-08-19 00:00:00"
+  },
+  "n_quarantined_files": 29,
+  "moved_files": [
+    {
+      "basename": "momentum_continuation.py",
+      "original_path": "D:\\algo claude 5\\profitmax algo trading\\strategies\\core\\momentum_continuation.py",
+      "codes": [
+        {
+          "code": "CORE-05",
+          "name": "CORE05_Momentum_Continuation",
+          "kind": "killed",
+          "reason": "OOS CAGR -5.14%, Sharpe -0.45, WFE 0.74, 9303 trades \u2014 KILL",
+          "oos": {
+            "oos_cagr_mean": -5.14,
+            "oos_sharpe_mean": -0.45,
+            "wfe_cagr": 0.74,
+            "oos_total_trades": 9303
+          }
+        }
+      ]
+    },
+    {
+      "basename": "short_pullback.py",
+      "original_path": "D:\\algo claude 5\\profitmax algo trading\\strategies\\core\\short_pullback.py",
+      "codes": [
+        {
+          "code": "CORE-01S",
+          "name": "CORE01_Short_Pullback",
+          "kind": "killed",
+          "reason": "OOS CAGR -9.27%, Sharpe -0.96, WFE 0.78, 9484 trades \u2014 KILL",
+          "oos": {
+            "oos_cagr_mean": -9.27,
+            "oos_sharpe_mean": -0.96,
+            "wfe_cagr": 0.78,
+            "oos_total_trades": 9484
+          }
+        }
+      ]
+    },
+    {
+      "basename": "supertrend_pullback.py",
+      "original_path": "D:\\algo claude 5\\profitmax algo trading\\strategies\\core\\supertrend_pullback.py",
+      "codes": [
+        {
+          "code": "CORE-01v4",
+          "name": "SupertrendPullback",
+          "kind": "killed",
+          "reason": "OOS CAGR -2.65%, Sharpe -0.35, WFE 0.44, 5688 trades \u2014 KILL",
+          "oos": {
+            "oos_cagr_mean": -2.65,
+            "oos_sharpe_mean": -0.35,
+            "wfe_cagr": 0.44,
+            "oos_total_trades": 5688
+          }
+        }
+      ]
+    },
+    {
+      "basename": "trend_pullback.py",
+      "original_path": "D:\\algo claude 5\\profitmax algo trading\\strategies\\core\\trend_pullback.py",
+      "codes": [
+        {
+          "code": "CORE-01",
+          "name": "CORE01_Trend_Pullback",
+          "kind": "killed",
+          "reason": "OOS CAGR -7.94%, Sharpe -0.76, WFE 0.79, 12243 trades \u2014 KILL",
+          "oos": {
+            "oos_cagr_mean": -7.94,
+            "oos_sharpe_mean": -0.76,
+            "wfe_cagr": 0.79,
+            "oos_total_trades": 12243
+          }
+        }
+      ]
+    },
+    {
+      "basename": "turtle_donchian.py",
+      "original_path": "D:\\algo claude 5\\profitmax algo trading\\strategies\\core\\turtle_donchian.py",
+      "codes": [
+        {
+          "code": "CORE-02",
+          "name": "Turtle Breakout Long",
+          "kind": "killed",
+          "reason": "OOS CAGR -4.0%, Sharpe -0.38, WFE 0.55, 9105 trades \u2014 KILL",
+          "oos": {
+            "oos_cagr_mean": -4.0,
+            "oos_sharpe_mean": -0.38,
+            "wfe_cagr": 0.55,
+            "oos_total_trades": 9105
+          }
+        },
+        {
+          "code": "CORE-02S",
+          "name": "Turtle Breakout Short",
+          "kind": "killed",
+          "reason": "OOS CAGR -6.23%, Sharpe -0.62, WFE 0.72, 6058 trades \u2014 KILL",
+          "oos": {
+            "oos_cagr_mean": -6.23,
+            "oos_sharpe_mean": -0.62,
+            "wfe_cagr": 0.72,
+            "oos_total_trades": 6058
+          }
+        }
+      ]
+    },
+    {
+      "basename": "cross_sectional_momentum.py",
+      "original_path": "D:\\algo claude 5\\profitmax algo trading\\strategies\\factor\\cross_sectional_momentum.py",
+      "codes": [
+        {
+          "code": "FACTOR-01",
+          "name": "FACTOR01_Momentum",
+          "kind": "killed",
+          "reason": "OOS CAGR -8.28%, Sharpe -0.61, WFE 0.47, 7946 trades \u2014 KILL",
+          "oos": {
+            "oos_cagr_mean": -8.28,
+            "oos_sharpe_mean": -0.61,
+            "wfe_cagr": 0.47,
+            "oos_total_trades": 7946
+          }
+        }
+      ]
+    },
+    {
+      "basename": "monthly_momentum.py",
+      "original_path": "D:\\algo claude 5\\profitmax algo trading\\strategies\\factor\\monthly_momentum.py",
+      "codes": [
+        {
+          "code": "FACTOR-01v2",
+          "name": "MonthlyMomentum",
+          "kind": "killed",
+          "reason": "OOS CAGR -1.27%, Sharpe -0.13, WFE 0.22, 2132 trades \u2014 KILL",
+          "oos": {
+            "oos_cagr_mean": -1.27,
+            "oos_sharpe_mean": -0.13,
+            "wfe_cagr": 0.22,
+            "oos_total_trades": 2132
+          }
+        }
+      ]
+    },
+    {
+      "basename": "pairs_cointegration.py",
+      "original_path": "D:\\algo claude 5\\profitmax algo trading\\strategies\\factor\\pairs_cointegration.py",
+      "codes": [
+        {
+          "code": "FACTOR-02",
+          "name": "Pairs Cointegration Long",
+          "kind": "killed",
+          "reason": "OOS CAGR -5.38%, Sharpe -0.21, WFE 0.52, 6137 trades \u2014 KILL",
+          "oos": {
+            "oos_cagr_mean": -5.38,
+            "oos_sharpe_mean": -0.21,
+            "wfe_cagr": 0.52,
+            "oos_total_trades": 6137
+          }
+        },
+        {
+          "code": "FACTOR-02S",
+          "name": "Pairs Cointegration Short",
+          "kind": "killed",
+          "reason": "OOS CAGR -8.47%, Sharpe -0.54, WFE 0.53, 7834 trades \u2014 KILL",
+          "oos": {
+            "oos_cagr_mean": -8.47,
+            "oos_sharpe_mean": -0.54,
+            "wfe_cagr": 0.53,
+            "oos_total_trades": 7834
+          }
+        }
+      ]
+    },
+    {
+      "basename": "hy10_vwap_rsi_volume.py",
+      "original_path": "D:\\algo claude 5\\profitmax algo trading\\strategies\\hybrid\\hy10_vwap_rsi_volume.py",
+      "codes": [
+        {
+          "code": "HY-10",
+          "name": "VWAP + RSI + Vol",
+          "kind": "untested",
+          "reason": "excluded from validation: needs 15m bars \u2014 no 23y intraday data",
+          "oos": {
+            "oos_cagr_mean": null,
+            "oos_sharpe_mean": null,
+            "wfe_cagr": null,
+            "oos_total_trades": null
+          }
+        }
+      ]
+    },
+    {
+      "basename": "hy11_orb.py",
+      "original_path": "D:\\algo claude 5\\profitmax algo trading\\strategies\\hybrid\\hy11_orb.py",
+      "codes": [
+        {
+          "code": "HY-11",
+          "name": "ORB Long",
+          "kind": "structural",
+          "reason": "declares timeframe_required=15m; validated on 1d \u2014 wrong-timeframe signals",
+          "oos": {
+            "oos_cagr_mean": null,
+            "oos_sharpe_mean": null,
+            "wfe_cagr": null,
+            "oos_total_trades": null
+          }
+        },
+        {
+          "code": "HY-11S",
+          "name": "ORB Short",
+          "kind": "structural",
+          "reason": "declares timeframe_required=15m; validated on 1d \u2014 wrong-timeframe signals",
+          "oos": {
+            "oos_cagr_mean": null,
+            "oos_sharpe_mean": null,
+            "wfe_cagr": null,
+            "oos_total_trades": null
+          }
+        }
+      ]
+    },
+    {
+      "basename": "hy12_ema_pullback.py",
+      "original_path": "D:\\algo claude 5\\profitmax algo trading\\strategies\\hybrid\\hy12_ema_pullback.py",
+      "codes": [
+        {
+          "code": "HY-12",
+          "name": "EMA Pullback Long",
+          "kind": "killed",
+          "reason": "OOS CAGR -3.32%, Sharpe -0.42, WFE 0.77, 5411 trades \u2014 KILL",
+          "oos": {
+            "oos_cagr_mean": -3.32,
+            "oos_sharpe_mean": -0.42,
+            "wfe_cagr": 0.77,
+            "oos_total_trades": 5411
+          }
+        },
+        {
+          "code": "HY-12S",
+          "name": "EMA Pullback Short",
+          "kind": "killed",
+          "reason": "OOS CAGR -6.08%, Sharpe -0.64, WFE 0.79, 5629 trades \u2014 KILL",
+          "oos": {
+            "oos_cagr_mean": -6.08,
+            "oos_sharpe_mean": -0.64,
+            "wfe_cagr": 0.79,
+            "oos_total_trades": 5629
+          }
+        }
+      ]
+    },
+    {
+      "basename": "hy14_gap_strategy.py",
+      "original_path": "D:\\algo claude 5\\profitmax algo trading\\strategies\\hybrid\\hy14_gap_strategy.py",
+      "codes": [
+        {
+          "code": "HY-14",
+          "name": "Gap And Go Long",
+          "kind": "killed",
+          "reason": "OOS CAGR -2.44%, Sharpe -0.44, WFE 0.6, 2826 trades \u2014 KILL",
+          "oos": {
+            "oos_cagr_mean": -2.44,
+            "oos_sharpe_mean": -0.44,
+            "wfe_cagr": 0.6,
+            "oos_total_trades": 2826
+          }
+        },
+        {
+          "code": "HY-14S",
+          "name": "Gap And Go Short",
+          "kind": "killed",
+          "reason": "OOS CAGR -0.91%, Sharpe -0.18, WFE 0.63, 726 trades \u2014 KILL",
+          "oos": {
+            "oos_cagr_mean": -0.91,
+            "oos_sharpe_mean": -0.18,
+            "wfe_cagr": 0.63,
+            "oos_total_trades": 726
+          }
+        },
+        {
+          "code": "HY-14F",
+          "name": "Gap Fill Long",
+          "kind": "killed",
+          "reason": "OOS CAGR 0.0%, Sharpe 0.0, WFE 0.0, 0 trades \u2014 KILL",
+          "oos": {
+            "oos_cagr_mean": 0.0,
+            "oos_sharpe_mean": 0.0,
+            "wfe_cagr": 0.0,
+            "oos_total_trades": 0
+          }
+        }
+      ]
+    },
+    {
+      "basename": "in06_rsi_divergence.py",
+      "original_path": "D:\\algo claude 5\\profitmax algo trading\\strategies\\indicator\\in06_rsi_divergence.py",
+      "codes": [
+        {
+          "code": "IN-06",
+          "name": "RSI Divergence Bull",
+          "kind": "killed",
+          "reason": "OOS CAGR 0.61%, Sharpe 0.1, WFE 1.04, 795 trades \u2014 KILL",
+          "oos": {
+            "oos_cagr_mean": 0.61,
+            "oos_sharpe_mean": 0.1,
+            "wfe_cagr": 1.04,
+            "oos_total_trades": 795
+          }
+        },
+        {
+          "code": "IN-06S",
+          "name": "RSI Divergence Bear",
+          "kind": "killed",
+          "reason": "OOS CAGR 0.61%, Sharpe 0.1, WFE 1.75, 1570 trades \u2014 KILL",
+          "oos": {
+            "oos_cagr_mean": 0.61,
+            "oos_sharpe_mean": 0.1,
+            "wfe_cagr": 1.75,
+            "oos_total_trades": 1570
+          }
+        }
+      ]
+    },
+    {
+      "basename": "in07_supertrend_adx.py",
+      "original_path": "D:\\algo claude 5\\profitmax algo trading\\strategies\\indicator\\in07_supertrend_adx.py",
+      "codes": [
+        {
+          "code": "IN-07",
+          "name": "Supertrend + ADX",
+          "kind": "untested",
+          "reason": "excluded from validation: needs 15m bars \u2014 no 23y intraday data",
+          "oos": {
+            "oos_cagr_mean": null,
+            "oos_sharpe_mean": null,
+            "wfe_cagr": null,
+            "oos_total_trades": null
+          }
+        }
+      ]
+    },
+    {
+      "basename": "in08_bollinger_reversion.py",
+      "original_path": "D:\\algo claude 5\\profitmax algo trading\\strategies\\indicator\\in08_bollinger_reversion.py",
+      "codes": [
+        {
+          "code": "IN-08",
+          "name": "BB Reversion Long",
+          "kind": "killed",
+          "reason": "OOS CAGR -0.13%, Sharpe -0.01, WFE 0.41, 131 trades \u2014 KILL",
+          "oos": {
+            "oos_cagr_mean": -0.13,
+            "oos_sharpe_mean": -0.01,
+            "wfe_cagr": 0.41,
+            "oos_total_trades": 131
+          }
+        },
+        {
+          "code": "IN-08S",
+          "name": "BB Reversion Short",
+          "kind": "killed",
+          "reason": "OOS CAGR -0.43%, Sharpe -0.07, WFE 0.58, 360 trades \u2014 KILL",
+          "oos": {
+            "oos_cagr_mean": -0.43,
+            "oos_sharpe_mean": -0.07,
+            "wfe_cagr": 0.58,
+            "oos_total_trades": 360
+          }
+        }
+      ]
+    },
+    {
+      "basename": "in09_connors_rsi2.py",
+      "original_path": "D:\\algo claude 5\\profitmax algo trading\\strategies\\indicator\\in09_connors_rsi2.py",
+      "codes": [
+        {
+          "code": "IN-09",
+          "name": "Connors RSI2 Long",
+          "kind": "killed",
+          "reason": "OOS CAGR -0.34%, Sharpe -0.03, WFE 0.18, 647 trades \u2014 KILL",
+          "oos": {
+            "oos_cagr_mean": -0.34,
+            "oos_sharpe_mean": -0.03,
+            "wfe_cagr": 0.18,
+            "oos_total_trades": 647
+          }
+        },
+        {
+          "code": "IN-09S",
+          "name": "Connors RSI2 Short",
+          "kind": "killed",
+          "reason": "OOS CAGR -0.35%, Sharpe -0.04, WFE 0.16, 414 trades \u2014 KILL",
+          "oos": {
+            "oos_cagr_mean": -0.35,
+            "oos_sharpe_mean": -0.04,
+            "wfe_cagr": 0.16,
+            "oos_total_trades": 414
+          }
+        }
+      ]
+    },
+    {
+      "basename": "orb_breakout.py",
+      "original_path": "D:\\algo claude 5\\profitmax algo trading\\strategies\\indicator\\orb_breakout.py",
+      "codes": [
+        {
+          "code": "IND-ORB",
+          "name": "ORB_Breakout",
+          "kind": "untested",
+          "reason": "excluded from validation: needs 15m bars \u2014 no 23y intraday data",
+          "oos": {
+            "oos_cagr_mean": null,
+            "oos_sharpe_mean": null,
+            "wfe_cagr": null,
+            "oos_total_trades": null
+          }
+        }
+      ]
+    },
+    {
+      "basename": "banknifty_strangle.py",
+      "original_path": "D:\\algo claude 5\\profitmax algo trading\\strategies\\options\\banknifty_strangle.py",
+      "codes": [
+        {
+          "code": "OPT-03",
+          "name": "BankNiftyStrangle",
+          "kind": "structural",
+          "reason": "index strangle run on individual equities \u2014 structurally meaningless",
+          "oos": {
+            "oos_cagr_mean": null,
+            "oos_sharpe_mean": null,
+            "wfe_cagr": null,
+            "oos_total_trades": null
+          }
+        }
+      ]
+    },
+    {
+      "basename": "nifty_short_straddle.py",
+      "original_path": "D:\\algo claude 5\\profitmax algo trading\\strategies\\options\\nifty_short_straddle.py",
+      "codes": [
+        {
+          "code": "OPT-02",
+          "name": "NiftyShortStraddle",
+          "kind": "structural",
+          "reason": "index short-straddle run on individual equities \u2014 structurally meaningless",
+          "oos": {
+            "oos_cagr_mean": null,
+            "oos_sharpe_mean": null,
+            "wfe_cagr": null,
+            "oos_total_trades": null
+          }
+        }
+      ]
+    },
+    {
+      "basename": "opt01_straddle.py",
+      "original_path": "D:\\algo claude 5\\profitmax algo trading\\strategies\\options\\opt01_straddle.py",
+      "codes": [
+        {
+          "code": "OPT-01",
+          "name": "Intraday Short Straddle",
+          "kind": "untested",
+          "reason": "excluded from validation: options strategy \u2014 index-option logic invalid on single equities",
+          "oos": {
+            "oos_cagr_mean": null,
+            "oos_sharpe_mean": null,
+            "wfe_cagr": null,
+            "oos_total_trades": null
+          }
+        }
+      ]
+    },
+    {
+      "basename": "weekly_iron_condor.py",
+      "original_path": "D:\\algo claude 5\\profitmax algo trading\\strategies\\options\\weekly_iron_condor.py",
+      "codes": [
+        {
+          "code": "OPT-04",
+          "name": "WeeklyIronCondor",
+          "kind": "untested",
+          "reason": "excluded from validation: options strategy \u2014 index-option logic invalid on single equities",
+          "oos": {
+            "oos_cagr_mean": null,
+            "oos_sharpe_mean": null,
+            "wfe_cagr": null,
+            "oos_total_trades": null
+          }
+        }
+      ]
+    },
+    {
+      "basename": "pa01_pinbar_volume.py",
+      "original_path": "D:\\algo claude 5\\profitmax algo trading\\strategies\\pa\\pa01_pinbar_volume.py",
+      "codes": [
+        {
+          "code": "PA-01",
+          "name": "Pinbar Volume",
+          "kind": "killed",
+          "reason": "OOS CAGR -1.36%, Sharpe -0.19, WFE 0.71, 1456 trades \u2014 KILL",
+          "oos": {
+            "oos_cagr_mean": -1.36,
+            "oos_sharpe_mean": -0.19,
+            "wfe_cagr": 0.71,
+            "oos_total_trades": 1456
+          }
+        },
+        {
+          "code": "PA-01S",
+          "name": "Short Pinbar Volume",
+          "kind": "killed",
+          "reason": "OOS CAGR -3.18%, Sharpe -0.48, WFE 0.59, 2742 trades \u2014 KILL",
+          "oos": {
+            "oos_cagr_mean": -3.18,
+            "oos_sharpe_mean": -0.48,
+            "wfe_cagr": 0.59,
+            "oos_total_trades": 2742
+          }
+        }
+      ]
+    },
+    {
+      "basename": "pa02_volume_breakdown.py",
+      "original_path": "D:\\algo claude 5\\profitmax algo trading\\strategies\\pa\\pa02_volume_breakdown.py",
+      "codes": [
+        {
+          "code": "PA-02S",
+          "name": "Volume Breakdown",
+          "kind": "killed",
+          "reason": "OOS CAGR -2.96%, Sharpe -0.43, WFE 0.82, 2238 trades \u2014 KILL",
+          "oos": {
+            "oos_cagr_mean": -2.96,
+            "oos_sharpe_mean": -0.43,
+            "wfe_cagr": 0.82,
+            "oos_total_trades": 2238
+          }
+        }
+      ]
+    },
+    {
+      "basename": "pa02_volume_breakout.py",
+      "original_path": "D:\\algo claude 5\\profitmax algo trading\\strategies\\pa\\pa02_volume_breakout.py",
+      "codes": [
+        {
+          "code": "PA-02",
+          "name": "Volume Breakout",
+          "kind": "untested",
+          "reason": "excluded from validation: needs 15m bars \u2014 no 23y intraday data",
+          "oos": {
+            "oos_cagr_mean": null,
+            "oos_sharpe_mean": null,
+            "wfe_cagr": null,
+            "oos_total_trades": null
+          }
+        }
+      ]
+    },
+    {
+      "basename": "pa03_inside_bar_breakout.py",
+      "original_path": "D:\\algo claude 5\\profitmax algo trading\\strategies\\pa\\pa03_inside_bar_breakout.py",
+      "codes": [
+        {
+          "code": "PA-03",
+          "name": "Inside Bar Breakout",
+          "kind": "killed",
+          "reason": "OOS CAGR -2.16%, Sharpe -0.32, WFE 0.66, 3046 trades \u2014 KILL",
+          "oos": {
+            "oos_cagr_mean": -2.16,
+            "oos_sharpe_mean": -0.32,
+            "wfe_cagr": 0.66,
+            "oos_total_trades": 3046
+          }
+        },
+        {
+          "code": "PA-03S",
+          "name": "Short Inside Bar Breakdown",
+          "kind": "killed",
+          "reason": "OOS CAGR -2.1%, Sharpe -0.38, WFE 0.78, 1797 trades \u2014 KILL",
+          "oos": {
+            "oos_cagr_mean": -2.1,
+            "oos_sharpe_mean": -0.38,
+            "wfe_cagr": 0.78,
+            "oos_total_trades": 1797
+          }
+        }
+      ]
+    },
+    {
+      "basename": "pa04_three_soldiers.py",
+      "original_path": "D:\\algo claude 5\\profitmax algo trading\\strategies\\pa\\pa04_three_soldiers.py",
+      "codes": [
+        {
+          "code": "PA-04",
+          "name": "Three White Soldiers",
+          "kind": "killed",
+          "reason": "OOS CAGR -0.08%, Sharpe -0.02, WFE 1.18, 111 trades \u2014 KILL",
+          "oos": {
+            "oos_cagr_mean": -0.08,
+            "oos_sharpe_mean": -0.02,
+            "wfe_cagr": 1.18,
+            "oos_total_trades": 111
+          }
+        },
+        {
+          "code": "PA-04S",
+          "name": "Three Black Crows",
+          "kind": "killed",
+          "reason": "OOS CAGR -0.27%, Sharpe -0.06, WFE 0.71, 228 trades \u2014 KILL",
+          "oos": {
+            "oos_cagr_mean": -0.27,
+            "oos_sharpe_mean": -0.06,
+            "wfe_cagr": 0.71,
+            "oos_total_trades": 228
+          }
+        }
+      ]
+    },
+    {
+      "basename": "pa05_support_bounce.py",
+      "original_path": "D:\\algo claude 5\\profitmax algo trading\\strategies\\pa\\pa05_support_bounce.py",
+      "codes": [
+        {
+          "code": "PA-05",
+          "name": "Support Bounce",
+          "kind": "killed",
+          "reason": "OOS CAGR -5.39%, Sharpe -0.53, WFE 0.81, 5543 trades \u2014 KILL",
+          "oos": {
+            "oos_cagr_mean": -5.39,
+            "oos_sharpe_mean": -0.53,
+            "wfe_cagr": 0.81,
+            "oos_total_trades": 5543
+          }
+        },
+        {
+          "code": "PA-05S",
+          "name": "Resistance Rejection",
+          "kind": "killed",
+          "reason": "OOS CAGR -10.26%, Sharpe -1.01, WFE 0.71, 9818 trades \u2014 KILL",
+          "oos": {
+            "oos_cagr_mean": -10.26,
+            "oos_sharpe_mean": -1.01,
+            "wfe_cagr": 0.71,
+            "oos_total_trades": 9818
+          }
+        }
+      ]
+    },
+    {
+      "basename": "bb_squeeze_v2.py",
+      "original_path": "D:\\algo claude 5\\profitmax algo trading\\strategies\\volatility\\bb_squeeze_v2.py",
+      "codes": [
+        {
+          "code": "VOL-01v2",
+          "name": "BBSqueezeV2",
+          "kind": "killed",
+          "reason": "OOS CAGR -0.05%, Sharpe -0.01, WFE 0.26, 75 trades \u2014 KILL",
+          "oos": {
+            "oos_cagr_mean": -0.05,
+            "oos_sharpe_mean": -0.01,
+            "wfe_cagr": 0.26,
+            "oos_total_trades": 75
+          }
+        }
+      ]
+    },
+    {
+      "basename": "iron_condor.py",
+      "original_path": "D:\\algo claude 5\\profitmax algo trading\\strategies\\options\\iron_condor.py",
+      "codes": [
+        {
+          "code": "OPT01",
+          "name": "Iron Condor (stub)",
+          "kind": "dead_code",
+          "reason": "abstract class, no generate_signals implementation \u2014 never instantiates, never registered, never one of the 41 validated codes",
+          "oos": {}
+        }
+      ]
+    }
+  ],
+  "survivors_kept": []
+}

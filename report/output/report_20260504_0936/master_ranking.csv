@@ -1,0 +1,7 @@
+Rank,Code,Strategy,Category,Trades,Win Rate %,Sharpe,Profit Factor,Max DD %,Avg Return %,WFE,MC P(Profit) %,Composite,Verdict
+1,CORE-01,CORE01_Trend_Pullback,CORE,2917,38.5,0.09,1.07,-21.01,7.14,-0.249,100.0,0.909,KILL
+2,PA-02,Volume Breakout,PA,1126,38.2,0.1,1.12,-15.52,5.89,0.0,100.0,0.8595,KILL
+3,HY-10,VWAP + RSI + Vol,HYBRID,976,37.5,0.09,1.13,-11.58,3.98,0.0,100.0,0.691,KILL
+4,IN-07,Supertrend + ADX,INDICATOR,518,38.4,0.0,1.07,-11.44,1.54,0.0,100.0,0.5479,KILL
+5,FACTOR-01,FACTOR01_Momentum,FACTOR,4383,37.0,0.02,1.02,-28.26,2.9,0.0,100.0,0.4521,KILL
+6,CORE-05,CORE05_Momentum_Continuation,CORE,2833,36.9,-0.02,1.0,-23.81,-0.18,-2.518,0.0,0.0599,KILL

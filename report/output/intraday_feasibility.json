@@ -1,0 +1,96 @@
+{
+  "generated": "2026-08-22T12:22:46.291640",
+  "universe": {
+    "symbols": 81,
+    "days": 7693,
+    "start": "1996-01-01",
+    "end": "2026-08-19",
+    "data_frequency": "daily OHLCV only \u2014 no intraday bars"
+  },
+  "data_integrity": {
+    "open_outside_hl_pct": 20.04660321311823,
+    "close_outside_hl_pct": 19.958660510677497,
+    "overnight_clip_pct": 0.031133000499090884,
+    "index_control": {
+      "^NSEI": {
+        "overnight_ann": 0.23689496554838002,
+        "overnight_sharpe": 2.5639004150728693
+      },
+      "^CRSLDX": {
+        "overnight_ann": 0.3437814298304492,
+        "overnight_sharpe": 2.8379564025587873
+      },
+      "^NSEBANK": {
+        "overnight_ann": 0.250339072019547,
+        "overnight_sharpe": 1.7776510316548049
+      }
+    },
+    "trustworthy": false
+  },
+  "cost_model": {
+    "small_orders_roundtrip_bps": 15.628120000000001,
+    "large_orders_roundtrip_bps": 8.548119999999999,
+    "delivery_roundtrip_bps": 32.0,
+    "breakdown_small_bps": {
+      "brokerage": 5.999999999999999,
+      "stt": 2.5,
+      "exchange": 0.614,
+      "sebi": 0.02,
+      "stamp": 0.3,
+      "gst": 1.1941199999999998,
+      "spread_impact": 5.0,
+      "TOTAL_roundtrip": 15.628120000000001
+    },
+    "annual_hurdle_1trade_per_day_pct": 39.3828624,
+    "gross_needed_for_10pct_net_pct": 49.38286240000001
+  },
+  "median_daily_range_pct": 2.6569847078046966,
+  "premium_decomposition": {
+    "OVERNIGHT": {
+      "ann_return": 0.4776455046716835,
+      "ann_vol": 0.13903379295206966,
+      "sharpe": 3.4354633828938725,
+      "pct_of_full": 199.01095089264496
+    },
+    "INTRADAY": {
+      "ann_return": -0.21163703882559626,
+      "ann_vol": 0.1892712933715223,
+      "sharpe": -1.1181676579457407,
+      "pct_of_full": -88.17855068004043
+    },
+    "FULL (C->C)": {
+      "ann_return": 0.24000965903094748,
+      "ann_vol": 0.2223818711790331,
+      "sharpe": 1.0792680975227642,
+      "pct_of_full": 100.0
+    }
+  },
+  "naive_strategies": {
+    "S1 buy-open/sell-close (intraday long)": {
+      "gross_sharpe": -1.0911942751949668,
+      "net_sharpe": -3.2229034398913123,
+      "net_cagr": -0.45732931172042746,
+      "net_maxdd": -0.9999999925998109
+    },
+    "S2 buy-close/sell-open (overnight hold)": {
+      "gross_sharpe": 3.3492651988941,
+      "net_sharpe": 0.4501772412973509,
+      "net_cagr": 0.05319915018092347,
+      "net_maxdd": -0.6174238294386853
+    },
+    "S3 gap-FADE (short gap, intraday)": {
+      "gross_sharpe": 5.027763479230625,
+      "net_sharpe": 2.2526856110678337,
+      "net_cagr": 0.3612959725246727,
+      "net_maxdd": -0.8500109242898674
+    },
+    "S4 gap-CONTINUE (follow gap, intraday)": {
+      "gross_sharpe": -5.027763479230625,
+      "net_sharpe": -7.802841347393414,
+      "net_cagr": -0.672482639147848,
+      "net_maxdd": -0.9999999999999986
+    }
+  },
+  "any_net_positive_proxy": true,
+  "verdict": "NOT FEASIBLE TO EVEN BACKTEST on current data: OHLC fails integrity (20% bad Opens); a real study REQUIRES purpose-collected, integrity-checked minute/tick data. And the verified ~39%/yr cost hurdle means the required edge is extreme."
+}

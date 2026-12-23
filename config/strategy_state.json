@@ -1,0 +1,565 @@
+{
+  "FACTOR-01": {
+    "enabled": true,
+    "budget": 37000.0,
+    "max_positions": 3,
+    "sl_override": null,
+    "tp_override": null
+  },
+  "IN-06": {
+    "enabled": true,
+    "budget": 106000.0,
+    "max_positions": 3,
+    "sl_override": null,
+    "tp_override": null
+  },
+  "FACTOR-01v2": {
+    "enabled": true,
+    "budget": 37000.0,
+    "max_positions": 3,
+    "sl_override": null,
+    "tp_override": null
+  },
+  "CORE-01v4": {
+    "enabled": true,
+    "budget": 37000.0,
+    "max_positions": 3,
+    "sl_override": null,
+    "tp_override": null
+  },
+  "CORE-01": {
+    "enabled": true,
+    "budget": 37000.0,
+    "max_positions": 3,
+    "sl_override": null,
+    "tp_override": null
+  },
+  "CORE-05": {
+    "enabled": true,
+    "budget": 37000.0,
+    "max_positions": 3,
+    "sl_override": null,
+    "tp_override": null
+  },
+  "FACTOR-02": {
+    "enabled": true,
+    "budget": 37000.0,
+    "max_positions": 3,
+    "sl_override": null,
+    "tp_override": null
+  },
+  "HY-12": {
+    "enabled": true,
+    "budget": 37000.0,
+    "max_positions": 3,
+    "sl_override": null,
+    "tp_override": null
+  },
+  "IN-07": {
+    "enabled": true,
+    "budget": 67000.0,
+    "max_positions": 3,
+    "sl_override": null,
+    "tp_override": null
+  },
+  "PA-01": {
+    "enabled": true,
+    "budget": 136000.0,
+    "max_positions": 3,
+    "sl_override": null,
+    "tp_override": null
+  },
+  "PA-03": {
+    "enabled": true,
+    "budget": 37000.0,
+    "max_positions": 3,
+    "sl_override": null,
+    "tp_override": null
+  },
+  "VOL-01v2": {
+    "enabled": true,
+    "budget": 670000.0,
+    "max_positions": 3,
+    "sl_override": null,
+    "tp_override": null
+  },
+  "HY-10": {
+    "enabled": true,
+    "budget": 45000.0,
+    "max_positions": 3,
+    "sl_override": null,
+    "tp_override": null
+  },
+  "IN-09": {
+    "enabled": true,
+    "budget": 81000.0,
+    "max_positions": 3,
+    "sl_override": null,
+    "tp_override": null
+  },
+  "PA-04": {
+    "enabled": false,
+    "budget": 100000,
+    "max_positions": 3,
+    "sl_override": null,
+    "tp_override": null
+  },
+  "PA-01S": {
+    "enabled": false,
+    "budget": 100000,
+    "max_positions": 3,
+    "sl_override": null,
+    "tp_override": null
+  },
+  "PA-02S": {
+    "enabled": false,
+    "budget": 100000,
+    "max_positions": 3,
+    "sl_override": null,
+    "tp_override": null
+  },
+  "PA-03S": {
+    "enabled": false,
+    "budget": 100000,
+    "max_positions": 3,
+    "sl_override": null,
+    "tp_override": null
+  },
+  "PA-04S": {
+    "enabled": false,
+    "budget": 100000,
+    "max_positions": 3,
+    "sl_override": null,
+    "tp_override": null
+  },
+  "PA-05S": {
+    "enabled": false,
+    "budget": 100000,
+    "max_positions": 3,
+    "sl_override": null,
+    "tp_override": null
+  },
+  "IN-06S": {
+    "enabled": false,
+    "budget": 100000,
+    "max_positions": 3,
+    "sl_override": null,
+    "tp_override": null
+  },
+  "IN-08S": {
+    "enabled": false,
+    "budget": 100000,
+    "max_positions": 3,
+    "sl_override": null,
+    "tp_override": null
+  },
+  "IN-09S": {
+    "enabled": false,
+    "budget": 100000,
+    "max_positions": 3,
+    "sl_override": null,
+    "tp_override": null
+  },
+  "HY-11": {
+    "enabled": false,
+    "budget": 100000,
+    "max_positions": 3,
+    "sl_override": null,
+    "tp_override": null
+  },
+  "HY-11S": {
+    "enabled": false,
+    "budget": 100000,
+    "max_positions": 3,
+    "sl_override": null,
+    "tp_override": null
+  },
+  "HY-12S": {
+    "enabled": false,
+    "budget": 100000,
+    "max_positions": 3,
+    "sl_override": null,
+    "tp_override": null
+  },
+  "HY-14S": {
+    "enabled": false,
+    "budget": 100000,
+    "max_positions": 3,
+    "sl_override": null,
+    "tp_override": null
+  },
+  "HY-14F": {
+    "enabled": false,
+    "budget": 100000,
+    "max_positions": 3,
+    "sl_override": null,
+    "tp_override": null
+  },
+  "CORE-01S": {
+    "enabled": true,
+    "budget": 100000,
+    "max_positions": 3,
+    "sl_override": null,
+    "tp_override": null
+  },
+  "CORE-02S": {
+    "enabled": false,
+    "budget": 100000,
+    "max_positions": 3,
+    "sl_override": null,
+    "tp_override": null
+  },
+  "FACTOR-02S": {
+    "enabled": false,
+    "budget": 100000,
+    "max_positions": 3,
+    "sl_override": null,
+    "tp_override": null
+  },
+  "OPT-01": {
+    "enabled": false,
+    "budget": 100000,
+    "max_positions": 3,
+    "sl_override": null,
+    "tp_override": null
+  },
+  "IN-08": {
+    "enabled": false,
+    "budget": 100000,
+    "max_positions": 3,
+    "sl_override": null,
+    "tp_override": null
+  },
+  "HY-14": {
+    "enabled": false,
+    "budget": 100000,
+    "max_positions": 3,
+    "sl_override": null,
+    "tp_override": null
+  },
+  "PA-05": {
+    "enabled": false,
+    "budget": 100000,
+    "max_positions": 3,
+    "sl_override": null,
+    "tp_override": null
+  },
+  "PA-02": {
+    "enabled": false,
+    "budget": 100000,
+    "max_positions": 3,
+    "sl_override": null,
+    "tp_override": null
+  },
+  "CORE-02": {
+    "enabled": false,
+    "budget": 100000,
+    "max_positions": 3,
+    "sl_override": null,
+    "tp_override": null
+  },
+  "IND-ORB": {
+    "enabled": false,
+    "budget": 100000,
+    "max_positions": 3,
+    "sl_override": null,
+    "tp_override": null
+  },
+  "OPT-03": {
+    "enabled": false,
+    "budget": 100000,
+    "max_positions": 3,
+    "sl_override": null,
+    "tp_override": null
+  },
+  "OPT-02": {
+    "enabled": false,
+    "budget": 100000,
+    "max_positions": 3,
+    "sl_override": null,
+    "tp_override": null
+  },
+  "_system": {
+    "is_trading": false
+  },
+  "Pinbar Volume": {
+    "enabled": true,
+    "budget": 100000,
+    "max_positions": 3,
+    "sl_override": null,
+    "tp_override": null
+  },
+  "Short Pinbar Volume": {
+    "enabled": false,
+    "budget": 100000,
+    "max_positions": 3,
+    "sl_override": null,
+    "tp_override": null
+  },
+  "Volume Breakdown": {
+    "enabled": false,
+    "budget": 100000,
+    "max_positions": 3,
+    "sl_override": null,
+    "tp_override": null
+  },
+  "Volume Breakout": {
+    "enabled": false,
+    "budget": 100000,
+    "max_positions": 3,
+    "sl_override": null,
+    "tp_override": null
+  },
+  "Inside Bar Breakout": {
+    "enabled": true,
+    "budget": 100000,
+    "max_positions": 3,
+    "sl_override": null,
+    "tp_override": null
+  },
+  "Short Inside Bar Breakdown": {
+    "enabled": false,
+    "budget": 100000,
+    "max_positions": 3,
+    "sl_override": null,
+    "tp_override": null
+  },
+  "Three White Soldiers": {
+    "enabled": false,
+    "budget": 100000,
+    "max_positions": 3,
+    "sl_override": null,
+    "tp_override": null
+  },
+  "Three Black Crows": {
+    "enabled": false,
+    "budget": 100000,
+    "max_positions": 3,
+    "sl_override": null,
+    "tp_override": null
+  },
+  "Support Bounce": {
+    "enabled": false,
+    "budget": 100000,
+    "max_positions": 3,
+    "sl_override": null,
+    "tp_override": null
+  },
+  "Resistance Rejection": {
+    "enabled": false,
+    "budget": 100000,
+    "max_positions": 3,
+    "sl_override": null,
+    "tp_override": null
+  },
+  "RSI Divergence Bull": {
+    "enabled": true,
+    "budget": 100000,
+    "max_positions": 3,
+    "sl_override": null,
+    "tp_override": null
+  },
+  "RSI Divergence Bear": {
+    "enabled": false,
+    "budget": 100000,
+    "max_positions": 3,
+    "sl_override": null,
+    "tp_override": null
+  },
+  "Supertrend + ADX": {
+    "enabled": true,
+    "budget": 100000,
+    "max_positions": 3,
+    "sl_override": null,
+    "tp_override": null
+  },
+  "BB Reversion Long": {
+    "enabled": false,
+    "budget": 100000,
+    "max_positions": 3,
+    "sl_override": null,
+    "tp_override": null
+  },
+  "BB Reversion Short": {
+    "enabled": false,
+    "budget": 100000,
+    "max_positions": 3,
+    "sl_override": null,
+    "tp_override": null
+  },
+  "Connors RSI2 Long": {
+    "enabled": true,
+    "budget": 100000,
+    "max_positions": 3,
+    "sl_override": null,
+    "tp_override": null
+  },
+  "Connors RSI2 Short": {
+    "enabled": false,
+    "budget": 100000,
+    "max_positions": 3,
+    "sl_override": null,
+    "tp_override": null
+  },
+  "ORB_Breakout": {
+    "enabled": false,
+    "budget": 100000,
+    "max_positions": 3,
+    "sl_override": null,
+    "tp_override": null
+  },
+  "VWAP + RSI + Vol": {
+    "enabled": true,
+    "budget": 100000,
+    "max_positions": 3,
+    "sl_override": null,
+    "tp_override": null
+  },
+  "ORB Long": {
+    "enabled": false,
+    "budget": 100000,
+    "max_positions": 3,
+    "sl_override": null,
+    "tp_override": null
+  },
+  "ORB Short": {
+    "enabled": false,
+    "budget": 100000,
+    "max_positions": 3,
+    "sl_override": null,
+    "tp_override": null
+  },
+  "EMA Pullback Long": {
+    "enabled": true,
+    "budget": 100000,
+    "max_positions": 3,
+    "sl_override": null,
+    "tp_override": null
+  },
+  "EMA Pullback Short": {
+    "enabled": false,
+    "budget": 100000,
+    "max_positions": 3,
+    "sl_override": null,
+    "tp_override": null
+  },
+  "Gap And Go Long": {
+    "enabled": false,
+    "budget": 100000,
+    "max_positions": 3,
+    "sl_override": null,
+    "tp_override": null
+  },
+  "Gap And Go Short": {
+    "enabled": false,
+    "budget": 100000,
+    "max_positions": 3,
+    "sl_override": null,
+    "tp_override": null
+  },
+  "Gap Fill Long": {
+    "enabled": false,
+    "budget": 100000,
+    "max_positions": 3,
+    "sl_override": null,
+    "tp_override": null
+  },
+  "BBSqueezeV2": {
+    "enabled": true,
+    "budget": 100000,
+    "max_positions": 3,
+    "sl_override": null,
+    "tp_override": null
+  },
+  "CORE05_Momentum_Continuation": {
+    "enabled": true,
+    "budget": 100000,
+    "max_positions": 3,
+    "sl_override": null,
+    "tp_override": null
+  },
+  "CORE01_Short_Pullback": {
+    "enabled": true,
+    "budget": 100000,
+    "max_positions": 3,
+    "sl_override": null,
+    "tp_override": null
+  },
+  "SupertrendPullback": {
+    "enabled": true,
+    "budget": 100000,
+    "max_positions": 3,
+    "sl_override": null,
+    "tp_override": null
+  },
+  "CORE01_Trend_Pullback": {
+    "enabled": true,
+    "budget": 100000,
+    "max_positions": 3,
+    "sl_override": null,
+    "tp_override": null
+  },
+  "Turtle Breakout Long": {
+    "enabled": false,
+    "budget": 100000,
+    "max_positions": 3,
+    "sl_override": null,
+    "tp_override": null
+  },
+  "Turtle Breakout Short": {
+    "enabled": false,
+    "budget": 100000,
+    "max_positions": 3,
+    "sl_override": null,
+    "tp_override": null
+  },
+  "FACTOR01_Momentum": {
+    "enabled": true,
+    "budget": 100000,
+    "max_positions": 3,
+    "sl_override": null,
+    "tp_override": null
+  },
+  "MonthlyMomentum": {
+    "enabled": true,
+    "budget": 100000,
+    "max_positions": 3,
+    "sl_override": null,
+    "tp_override": null
+  },
+  "Pairs Cointegration Long": {
+    "enabled": true,
+    "budget": 100000,
+    "max_positions": 3,
+    "sl_override": null,
+    "tp_override": null
+  },
+  "Pairs Cointegration Short": {
+    "enabled": false,
+    "budget": 100000,
+    "max_positions": 3,
+    "sl_override": null,
+    "tp_override": null
+  },
+  "BankNiftyStrangle": {
+    "enabled": false,
+    "budget": 100000,
+    "max_positions": 3,
+    "sl_override": null,
+    "tp_override": null
+  },
+  "NiftyShortStraddle": {
+    "enabled": false,
+    "budget": 100000,
+    "max_positions": 3,
+    "sl_override": null,
+    "tp_override": null
+  },
+  "WeeklyIronCondor": {
+    "enabled": false,
+    "budget": 100000,
+    "max_positions": 3,
+    "sl_override": null,
+    "tp_override": null
+  }
+}

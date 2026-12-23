@@ -1,0 +1,783 @@
+{
+  "timestamp": "2026-04-30T15:45:06.618750",
+  "summary": {
+    "total": 110,
+    "passed": 110,
+    "failed": 0,
+    "warned": 0,
+    "critical_fails": 0,
+    "score_pct": 100.0
+  },
+  "checks": [
+    {
+      "section": "1-Structure",
+      "name": "File: main.py",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "1-Structure",
+      "name": "File: scheduler.py",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "1-Structure",
+      "name": "File: requirements.txt",
+      "priority": "HIGH",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "1-Structure",
+      "name": "File: config/settings.py",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "1-Structure",
+      "name": "File: data/pull_nse_data.py",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "1-Structure",
+      "name": "File: data/indicator_frame.py",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "1-Structure",
+      "name": "File: data/quality_guard.py",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "1-Structure",
+      "name": "File: strategies/base.py",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "1-Structure",
+      "name": "File: strategies/registry.py",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "1-Structure",
+      "name": "File: risk/sizer.py",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "1-Structure",
+      "name": "File: risk/circuit_breaker.py",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "1-Structure",
+      "name": "File: execution/paper_broker.py",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "1-Structure",
+      "name": "File: alerts/telegram.py",
+      "priority": "HIGH",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "1-Structure",
+      "name": "File: core/engine.py",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "1-Structure",
+      "name": "File: risk/portfolio_risk.py",
+      "priority": "HIGH",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "1-Structure",
+      "name": "File: risk/trade_journal.py",
+      "priority": "HIGH",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "1-Structure",
+      "name": "File: execution/openalgo_client.py",
+      "priority": "HIGH",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "1-Structure",
+      "name": "File: ml/trainer.py",
+      "priority": "HIGH",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "1-Structure",
+      "name": "Dir: strategies/pa",
+      "priority": "HIGH",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "1-Structure",
+      "name": "Dir: strategies/indicator",
+      "priority": "HIGH",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "1-Structure",
+      "name": "Dir: strategies/hybrid",
+      "priority": "HIGH",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "1-Structure",
+      "name": "Dir: strategies/volatility",
+      "priority": "HIGH",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "1-Structure",
+      "name": "Dir: backtest",
+      "priority": "HIGH",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "1-Structure",
+      "name": "Dir: ml",
+      "priority": "HIGH",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "1-Structure",
+      "name": "Dir: risk",
+      "priority": "HIGH",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "1-Structure",
+      "name": "Dir: execution",
+      "priority": "HIGH",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "1-Structure",
+      "name": ".gitignore excludes .env",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": ".env not in .gitignore"
+    },
+    {
+      "section": "1-Structure",
+      "name": "No hardcoded API keys",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "2-Config",
+      "name": "Pydantic BaseSettings",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "2-Config",
+      "name": "Setting: CAPITAL",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "2-Config",
+      "name": "Setting: RISK_PCT",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "2-Config",
+      "name": "Setting: MAX_POSITIONS",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "2-Config",
+      "name": "Setting: DAILY_LOSS_LIMIT",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "2-Config",
+      "name": "Setting: BROKER_MODE",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "2-Config",
+      "name": "Setting: ML_CONFIDENCE_THRESHOLD",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "2-Config",
+      "name": "Setting: WATCHLIST",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "2-Config",
+      "name": "Setting: NIFTY_SYMBOL",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "2-Config",
+      "name": "BROKER_MODE defaults paper",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "2-Config",
+      "name": "No print() in settings",
+      "priority": "HIGH",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "3-Data",
+      "name": "auto_adjust=True in yfinance",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "3-Data",
+      "name": "Indicator: EMA",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "3-Data",
+      "name": "Indicator: RSI",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "3-Data",
+      "name": "Indicator: ATR",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "3-Data",
+      "name": "Indicator: BB",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "3-Data",
+      "name": "Indicator: MACD",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "3-Data",
+      "name": "Indicator: ADX",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "3-Data",
+      "name": "Indicator: Supertrend",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "3-Data",
+      "name": "Indicator: OBV",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "3-Data",
+      "name": "Indicator: Vol_Ratio",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "3-Data",
+      "name": "Indicator: VWAP",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "3-Data",
+      "name": "Indicator: vol_avg",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "3-Data",
+      "name": "QualityGuard checks NaN",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "3-Data",
+      "name": "QualityGuard checks zero volume",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "3-Data",
+      "name": "QualityGuard checks price spikes",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "3-Data",
+      "name": "QualityGuard checks len>=50",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "3-Data",
+      "name": "No strategy recomputes indicators",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": "Recomputing in: []"
+    },
+    {
+      "section": "4-Strategies",
+      "name": "BaseStrategy is ABC",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "4-Strategies",
+      "name": "Signal has all 9 fields",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "4-Strategies",
+      "name": "Signal.risk_reward property",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "4-Strategies",
+      "name": "Signal.is_valid()",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "4-Strategies",
+      "name": "@register_strategy decorator",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "4-Strategies",
+      "name": "pkgutil auto-discovery",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "4-Strategies",
+      "name": "No lookahead bias (iloc[-2] for conditions)",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": "Violations: []"
+    },
+    {
+      "section": "4-Strategies",
+      "name": "is_valid() called in all strategies",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": "Missing: []"
+    },
+    {
+      "section": "4-Strategies",
+      "name": "No print() in strategies",
+      "priority": "HIGH",
+      "status": "PASS",
+      "detail": "print() in: []"
+    },
+    {
+      "section": "4-Strategies",
+      "name": "ATR referenced in strategies (for stops)",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": "No ATR in: []"
+    },
+    {
+      "section": "5-Risk",
+      "name": "ATR-based position sizing",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "5-Risk",
+      "name": "15% position cap",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "5-Risk",
+      "name": "Circuit breaker at daily loss limit",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "5-Risk",
+      "name": "Circuit breaker checked in engine",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "5-Risk",
+      "name": "Sector exposure cap",
+      "priority": "HIGH",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "5-Risk",
+      "name": "Auto square-off at 15:15",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "5-Risk",
+      "name": "Trade journal append-only",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "6-Broker",
+      "name": "STT deducted",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "6-Broker",
+      "name": "Exchange charges",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "6-Broker",
+      "name": "Brokerage \u20b920",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "6-Broker",
+      "name": "GST 18%",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "6-Broker",
+      "name": "Slippage simulated",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "6-Broker",
+      "name": "Same interface (execute) on both brokers",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "6-Broker",
+      "name": "BROKER_MODE toggle in engine",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "7-ML",
+      "name": "Default 0.65 when model=None",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "7-ML",
+      "name": "TimeSeriesSplit (not random)",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "7-ML",
+      "name": "Min 200 trades for training",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "7-ML",
+      "name": "HMM uses ^NSEI",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "7-ML",
+      "name": "HMM uses returns+volatility",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "7-ML",
+      "name": "Weekly retrain job exists",
+      "priority": "HIGH",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "8-Backtest",
+      "name": "Fee model in backtest",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "8-Backtest",
+      "name": "Walk-forward with rolling windows",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "8-Backtest",
+      "name": "Slippage in backtest",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "9-Scheduler",
+      "name": "Timezone Asia/Kolkata",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "9-Scheduler",
+      "name": "NSE holiday list",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "9-Scheduler",
+      "name": "Market hours 9:15-15:30",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "9-Scheduler",
+      "name": "loguru used",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "9-Scheduler",
+      "name": "No print() in entire codebase",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": "print() in: []"
+    },
+    {
+      "section": "9-Scheduler",
+      "name": "logger.exception() in except blocks (not .error())",
+      "priority": "HIGH",
+      "status": "PASS",
+      "detail": "logger.error in except: []"
+    },
+    {
+      "section": "10-Imports",
+      "name": "Import: config.settings",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "10-Imports",
+      "name": "Import: strategies.base",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "10-Imports",
+      "name": "Import: strategies.registry",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "10-Imports",
+      "name": "Import: risk.sizer",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "10-Imports",
+      "name": "Import: execution.paper_broker",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "10-Imports",
+      "name": "Import: ml.signal_scorer",
+      "priority": "HIGH",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "10-Imports",
+      "name": "Import: ml.regime_detector",
+      "priority": "HIGH",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "10-Imports",
+      "name": "Import: core.engine",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "10-Imports",
+      "name": "Import: risk.portfolio_risk",
+      "priority": "HIGH",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "10-Imports",
+      "name": "Import: risk.trade_journal",
+      "priority": "HIGH",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "10-Imports",
+      "name": "All active strategies load via registry",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": "6 strategies"
+    },
+    {
+      "section": "10-Imports",
+      "name": "ABC prevents bad instantiation",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "10-Imports",
+      "name": "Signal.risk_reward + is_valid() work",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": "RR=1.50, valid(1.5)=True"
+    },
+    {
+      "section": "11-LiveData",
+      "name": "yfinance fetch RELIANCE.NS",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": "5 rows"
+    },
+    {
+      "section": "11-LiveData",
+      "name": "All strategies run on live data",
+      "priority": "CRITICAL",
+      "status": "PASS",
+      "detail": "6 ran, 0 signals"
+    }
+  ]
+}

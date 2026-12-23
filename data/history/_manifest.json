@@ -1,0 +1,770 @@
+{
+  "symbols": {
+    "^NSEI": {
+      "bars": 4642,
+      "start": "2007-09-17",
+      "end": "2026-08-19",
+      "years": 18.9,
+      "downloaded": "2026-08-20T02:41:03.906388+00:00",
+      "source": "yfinance",
+      "is_index": true
+    },
+    "^NSEBANK": {
+      "bars": 4657,
+      "start": "2007-09-17",
+      "end": "2026-08-19",
+      "years": 18.9,
+      "downloaded": "2026-08-20T02:41:04.537929+00:00",
+      "source": "yfinance",
+      "is_index": true
+    },
+    "^INDIAVIX": {
+      "bars": 4523,
+      "start": "2008-03-03",
+      "end": "2026-08-19",
+      "years": 18.5,
+      "downloaded": "2026-08-20T02:41:05.625855+00:00",
+      "source": "yfinance",
+      "is_index": true
+    },
+    "^CRSLDX": {
+      "bars": 5139,
+      "start": "2005-09-26",
+      "end": "2026-08-19",
+      "years": 20.9,
+      "downloaded": "2026-08-20T02:41:06.351879+00:00",
+      "source": "yfinance",
+      "is_index": true
+    },
+    "ADANIENT": {
+      "bars": 5996,
+      "start": "2002-07-01",
+      "end": "2026-08-19",
+      "years": 24.1,
+      "downloaded": "2026-08-20T02:41:07.937171+00:00",
+      "source": "yfinance",
+      "is_index": false
+    },
+    "ADANIPORTS": {
+      "bars": 4620,
+      "start": "2007-11-27",
+      "end": "2026-08-19",
+      "years": 18.7,
+      "downloaded": "2026-08-20T02:41:08.641864+00:00",
+      "source": "yfinance",
+      "is_index": false
+    },
+    "APOLLOHOSP": {
+      "bars": 5993,
+      "start": "2002-07-01",
+      "end": "2026-08-18",
+      "years": 24.1,
+      "downloaded": "2026-08-20T02:41:09.398141+00:00",
+      "source": "yfinance",
+      "is_index": false
+    },
+    "ASIANPAINT": {
+      "bars": 5994,
+      "start": "2002-07-01",
+      "end": "2026-08-19",
+      "years": 24.1,
+      "downloaded": "2026-08-20T02:41:10.334514+00:00",
+      "source": "yfinance",
+      "is_index": false
+    },
+    "AXISBANK": {
+      "bars": 6930,
+      "start": "1998-11-27",
+      "end": "2026-08-19",
+      "years": 27.7,
+      "downloaded": "2026-08-20T02:41:11.336195+00:00",
+      "source": "yfinance",
+      "is_index": false
+    },
+    "BAJAJ-AUTO": {
+      "bars": 5996,
+      "start": "2002-07-01",
+      "end": "2026-08-18",
+      "years": 24.1,
+      "downloaded": "2026-08-20T02:41:12.793176+00:00",
+      "source": "yfinance",
+      "is_index": false
+    },
+    "BAJAJFINSV": {
+      "bars": 5963,
+      "start": "2002-08-12",
+      "end": "2026-08-19",
+      "years": 24.0,
+      "downloaded": "2026-08-20T02:41:13.967107+00:00",
+      "source": "yfinance",
+      "is_index": false
+    },
+    "BAJFINANCE": {
+      "bars": 5994,
+      "start": "2002-07-01",
+      "end": "2026-08-19",
+      "years": 24.1,
+      "downloaded": "2026-08-20T02:41:14.876923+00:00",
+      "source": "yfinance",
+      "is_index": false
+    },
+    "BEL": {
+      "bars": 5994,
+      "start": "2002-07-01",
+      "end": "2026-08-19",
+      "years": 24.1,
+      "downloaded": "2026-08-20T02:41:16.112809+00:00",
+      "source": "yfinance",
+      "is_index": false
+    },
+    "BHARTIARTL": {
+      "bars": 5994,
+      "start": "2002-07-01",
+      "end": "2026-08-19",
+      "years": 24.1,
+      "downloaded": "2026-08-20T02:41:17.133357+00:00",
+      "source": "yfinance",
+      "is_index": false
+    },
+    "CIPLA": {
+      "bars": 7690,
+      "start": "1996-01-01",
+      "end": "2026-08-18",
+      "years": 30.6,
+      "downloaded": "2026-08-20T02:41:17.946155+00:00",
+      "source": "yfinance",
+      "is_index": false
+    },
+    "COALINDIA": {
+      "bars": 3897,
+      "start": "2010-11-04",
+      "end": "2026-08-19",
+      "years": 15.8,
+      "downloaded": "2026-08-20T02:41:18.786296+00:00",
+      "source": "yfinance",
+      "is_index": false
+    },
+    "DRREDDY": {
+      "bars": 7689,
+      "start": "1996-01-01",
+      "end": "2026-08-19",
+      "years": 30.6,
+      "downloaded": "2026-08-20T02:41:19.786301+00:00",
+      "source": "yfinance",
+      "is_index": false
+    },
+    "EICHERMOT": {
+      "bars": 7688,
+      "start": "1996-01-01",
+      "end": "2026-08-18",
+      "years": 30.6,
+      "downloaded": "2026-08-20T02:41:20.640262+00:00",
+      "source": "yfinance",
+      "is_index": false
+    },
+    "ETERNAL": {
+      "bars": 1258,
+      "start": "2021-07-23",
+      "end": "2026-08-19",
+      "years": 5.1,
+      "downloaded": "2026-08-20T02:41:21.259604+00:00",
+      "source": "yfinance",
+      "is_index": false
+    },
+    "GRASIM": {
+      "bars": 5993,
+      "start": "2002-07-01",
+      "end": "2026-08-18",
+      "years": 24.1,
+      "downloaded": "2026-08-20T02:41:22.132441+00:00",
+      "source": "yfinance",
+      "is_index": false
+    },
+    "HCLTECH": {
+      "bars": 5968,
+      "start": "2002-08-12",
+      "end": "2026-08-19",
+      "years": 24.0,
+      "downloaded": "2026-08-20T02:41:22.939243+00:00",
+      "source": "yfinance",
+      "is_index": false
+    },
+    "HDFCBANK": {
+      "bars": 7692,
+      "start": "1996-01-01",
+      "end": "2026-08-19",
+      "years": 30.6,
+      "downloaded": "2026-08-20T02:41:23.792101+00:00",
+      "source": "yfinance",
+      "is_index": false
+    },
+    "HDFCLIFE": {
+      "bars": 2165,
+      "start": "2017-11-17",
+      "end": "2026-08-19",
+      "years": 8.8,
+      "downloaded": "2026-08-20T02:41:24.452969+00:00",
+      "source": "yfinance",
+      "is_index": false
+    },
+    "HEROMOTOCO": {
+      "bars": 5994,
+      "start": "2002-07-01",
+      "end": "2026-08-19",
+      "years": 24.1,
+      "downloaded": "2026-08-20T02:41:25.952682+00:00",
+      "source": "yfinance",
+      "is_index": false
+    },
+    "HINDALCO": {
+      "bars": 7692,
+      "start": "1996-01-01",
+      "end": "2026-08-19",
+      "years": 30.6,
+      "downloaded": "2026-08-20T02:41:27.028155+00:00",
+      "source": "yfinance",
+      "is_index": false
+    },
+    "HINDUNILVR": {
+      "bars": 7692,
+      "start": "1996-01-01",
+      "end": "2026-08-19",
+      "years": 30.6,
+      "downloaded": "2026-08-20T02:41:28.229565+00:00",
+      "source": "yfinance",
+      "is_index": false
+    },
+    "ICICIBANK": {
+      "bars": 5994,
+      "start": "2002-07-01",
+      "end": "2026-08-19",
+      "years": 24.1,
+      "downloaded": "2026-08-20T02:41:29.137945+00:00",
+      "source": "yfinance",
+      "is_index": false
+    },
+    "INDUSINDBK": {
+      "bars": 5994,
+      "start": "2002-07-01",
+      "end": "2026-08-18",
+      "years": 24.1,
+      "downloaded": "2026-08-20T02:41:30.261223+00:00",
+      "source": "yfinance",
+      "is_index": false
+    },
+    "INFY": {
+      "bars": 7692,
+      "start": "1996-01-01",
+      "end": "2026-08-19",
+      "years": 30.6,
+      "downloaded": "2026-08-20T02:41:31.162477+00:00",
+      "source": "yfinance",
+      "is_index": false
+    },
+    "ITC": {
+      "bars": 7689,
+      "start": "1996-01-01",
+      "end": "2026-08-19",
+      "years": 30.6,
+      "downloaded": "2026-08-20T02:41:32.969907+00:00",
+      "source": "yfinance",
+      "is_index": false
+    },
+    "JIOFIN": {
+      "bars": 743,
+      "start": "2023-08-21",
+      "end": "2026-08-19",
+      "years": 3.0,
+      "downloaded": "2026-08-20T02:41:33.640191+00:00",
+      "source": "yfinance",
+      "is_index": false
+    },
+    "JSWSTEEL": {
+      "bars": 5774,
+      "start": "2003-05-08",
+      "end": "2026-08-19",
+      "years": 23.3,
+      "downloaded": "2026-08-20T02:41:34.715520+00:00",
+      "source": "yfinance",
+      "is_index": false
+    },
+    "KOTAKBANK": {
+      "bars": 6256,
+      "start": "2001-07-02",
+      "end": "2026-08-19",
+      "years": 25.1,
+      "downloaded": "2026-08-20T02:41:36.431465+00:00",
+      "source": "yfinance",
+      "is_index": false
+    },
+    "LT": {
+      "bars": 5997,
+      "start": "2002-07-01",
+      "end": "2026-08-19",
+      "years": 24.1,
+      "downloaded": "2026-08-20T02:41:37.896590+00:00",
+      "source": "yfinance",
+      "is_index": false
+    },
+    "M&M": {
+      "bars": 7690,
+      "start": "1996-01-01",
+      "end": "2026-08-19",
+      "years": 30.6,
+      "downloaded": "2026-08-20T02:41:38.834572+00:00",
+      "source": "yfinance",
+      "is_index": false
+    },
+    "MARUTI": {
+      "bars": 5730,
+      "start": "2003-07-09",
+      "end": "2026-08-19",
+      "years": 23.1,
+      "downloaded": "2026-08-20T02:41:39.848050+00:00",
+      "source": "yfinance",
+      "is_index": false
+    },
+    "NESTLEIND": {
+      "bars": 5967,
+      "start": "2002-08-12",
+      "end": "2026-08-19",
+      "years": 24.0,
+      "downloaded": "2026-08-20T02:41:40.649402+00:00",
+      "source": "yfinance",
+      "is_index": false
+    },
+    "NTPC": {
+      "bars": 5383,
+      "start": "2004-11-05",
+      "end": "2026-08-19",
+      "years": 21.8,
+      "downloaded": "2026-08-20T02:41:41.591142+00:00",
+      "source": "yfinance",
+      "is_index": false
+    },
+    "ONGC": {
+      "bars": 7689,
+      "start": "1996-01-01",
+      "end": "2026-08-19",
+      "years": 30.6,
+      "downloaded": "2026-08-20T02:41:42.912677+00:00",
+      "source": "yfinance",
+      "is_index": false
+    },
+    "POWERGRID": {
+      "bars": 4656,
+      "start": "2007-10-05",
+      "end": "2026-08-19",
+      "years": 18.9,
+      "downloaded": "2026-08-20T02:41:43.688842+00:00",
+      "source": "yfinance",
+      "is_index": false
+    },
+    "RELIANCE": {
+      "bars": 7689,
+      "start": "1996-01-01",
+      "end": "2026-08-19",
+      "years": 30.6,
+      "downloaded": "2026-08-20T02:41:44.827571+00:00",
+      "source": "yfinance",
+      "is_index": false
+    },
+    "SBILIFE": {
+      "bars": 2197,
+      "start": "2017-10-03",
+      "end": "2026-08-19",
+      "years": 8.9,
+      "downloaded": "2026-08-20T02:41:46.042822+00:00",
+      "source": "yfinance",
+      "is_index": false
+    },
+    "SBIN": {
+      "bars": 7690,
+      "start": "1996-01-01",
+      "end": "2026-08-19",
+      "years": 30.6,
+      "downloaded": "2026-08-20T02:41:47.084116+00:00",
+      "source": "yfinance",
+      "is_index": false
+    },
+    "SHRIRAMFIN": {
+      "bars": 5997,
+      "start": "2002-07-01",
+      "end": "2026-08-19",
+      "years": 24.1,
+      "downloaded": "2026-08-20T02:41:48.146556+00:00",
+      "source": "yfinance",
+      "is_index": false
+    },
+    "SUNPHARMA": {
+      "bars": 7692,
+      "start": "1996-01-01",
+      "end": "2026-08-19",
+      "years": 30.6,
+      "downloaded": "2026-08-20T02:41:49.667414+00:00",
+      "source": "yfinance",
+      "is_index": false
+    },
+    "TATACONSUM": {
+      "bars": 7688,
+      "start": "1996-01-01",
+      "end": "2026-08-18",
+      "years": 30.6,
+      "downloaded": "2026-08-20T02:41:50.924432+00:00",
+      "source": "yfinance",
+      "is_index": false
+    },
+    "TATASTEEL": {
+      "bars": 7692,
+      "start": "1996-01-01",
+      "end": "2026-08-19",
+      "years": 30.6,
+      "downloaded": "2026-08-20T02:42:00.470460+00:00",
+      "source": "yfinance",
+      "is_index": false
+    },
+    "TCS": {
+      "bars": 5965,
+      "start": "2002-08-12",
+      "end": "2026-08-19",
+      "years": 24.0,
+      "downloaded": "2026-08-20T02:42:01.639771+00:00",
+      "source": "yfinance",
+      "is_index": false
+    },
+    "TECHM": {
+      "bars": 4930,
+      "start": "2006-08-28",
+      "end": "2026-08-18",
+      "years": 20.0,
+      "downloaded": "2026-08-20T02:42:02.709004+00:00",
+      "source": "yfinance",
+      "is_index": false
+    },
+    "TITAN": {
+      "bars": 7692,
+      "start": "1996-01-01",
+      "end": "2026-08-19",
+      "years": 30.6,
+      "downloaded": "2026-08-20T02:42:03.635577+00:00",
+      "source": "yfinance",
+      "is_index": false
+    },
+    "TRENT": {
+      "bars": 5993,
+      "start": "2002-07-01",
+      "end": "2026-08-18",
+      "years": 24.1,
+      "downloaded": "2026-08-20T02:42:04.593860+00:00",
+      "source": "yfinance",
+      "is_index": false
+    },
+    "ULTRACEMCO": {
+      "bars": 5964,
+      "start": "2002-08-12",
+      "end": "2026-08-19",
+      "years": 24.0,
+      "downloaded": "2026-08-20T02:42:06.450160+00:00",
+      "source": "yfinance",
+      "is_index": false
+    },
+    "WIPRO": {
+      "bars": 7692,
+      "start": "1996-01-01",
+      "end": "2026-08-19",
+      "years": 30.6,
+      "downloaded": "2026-08-20T02:42:07.902422+00:00",
+      "source": "yfinance",
+      "is_index": false
+    },
+    "SHREECEM": {
+      "bars": 6253,
+      "start": "2001-07-02",
+      "end": "2026-08-18",
+      "years": 25.1,
+      "downloaded": "2026-08-20T02:42:22.316936+00:00",
+      "source": "yfinance",
+      "is_index": false
+    },
+    "UPL": {
+      "bars": 5994,
+      "start": "2002-07-01",
+      "end": "2026-08-18",
+      "years": 24.1,
+      "downloaded": "2026-08-20T02:42:23.052013+00:00",
+      "source": "yfinance",
+      "is_index": false
+    },
+    "IOC": {
+      "bars": 7614,
+      "start": "1996-04-15",
+      "end": "2026-08-19",
+      "years": 30.3,
+      "downloaded": "2026-08-20T02:42:23.956422+00:00",
+      "source": "yfinance",
+      "is_index": false
+    },
+    "GAIL": {
+      "bars": 7362,
+      "start": "1997-04-02",
+      "end": "2026-08-19",
+      "years": 29.4,
+      "downloaded": "2026-08-20T02:42:24.879328+00:00",
+      "source": "yfinance",
+      "is_index": false
+    },
+    "BPCL": {
+      "bars": 7688,
+      "start": "1996-01-02",
+      "end": "2026-08-19",
+      "years": 30.6,
+      "downloaded": "2026-08-20T02:42:26.228399+00:00",
+      "source": "yfinance",
+      "is_index": false
+    },
+    "VEDL": {
+      "bars": 7692,
+      "start": "1996-01-01",
+      "end": "2026-08-19",
+      "years": 30.6,
+      "downloaded": "2026-08-20T02:42:27.720146+00:00",
+      "source": "yfinance",
+      "is_index": false
+    },
+    "ZEEL": {
+      "bars": 5994,
+      "start": "2002-07-01",
+      "end": "2026-08-19",
+      "years": 24.1,
+      "downloaded": "2026-08-20T02:42:29.403999+00:00",
+      "source": "yfinance",
+      "is_index": false
+    },
+    "DIVISLAB": {
+      "bars": 5814,
+      "start": "2003-03-12",
+      "end": "2026-08-19",
+      "years": 23.4,
+      "downloaded": "2026-08-20T02:42:30.192031+00:00",
+      "source": "yfinance",
+      "is_index": false
+    },
+    "BRITANNIA": {
+      "bars": 7691,
+      "start": "1996-01-02",
+      "end": "2026-08-19",
+      "years": 30.6,
+      "downloaded": "2026-08-20T02:42:31.388022+00:00",
+      "source": "yfinance",
+      "is_index": false
+    },
+    "DABUR": {
+      "bars": 5994,
+      "start": "2002-07-01",
+      "end": "2026-08-19",
+      "years": 24.1,
+      "downloaded": "2026-08-20T02:42:32.651915+00:00",
+      "source": "yfinance",
+      "is_index": false
+    },
+    "BOSCHLTD": {
+      "bars": 5994,
+      "start": "2002-07-01",
+      "end": "2026-08-18",
+      "years": 24.1,
+      "downloaded": "2026-08-20T02:42:33.654565+00:00",
+      "source": "yfinance",
+      "is_index": false
+    },
+    "ACC": {
+      "bars": 5994,
+      "start": "2002-07-01",
+      "end": "2026-08-19",
+      "years": 24.1,
+      "downloaded": "2026-08-20T02:42:34.602135+00:00",
+      "source": "yfinance",
+      "is_index": false
+    },
+    "AMBUJACEM": {
+      "bars": 5995,
+      "start": "2002-07-01",
+      "end": "2026-08-19",
+      "years": 24.1,
+      "downloaded": "2026-08-20T02:42:36.131797+00:00",
+      "source": "yfinance",
+      "is_index": false
+    },
+    "TATAPOWER": {
+      "bars": 7689,
+      "start": "1996-01-01",
+      "end": "2026-08-19",
+      "years": 30.6,
+      "downloaded": "2026-08-20T02:42:37.158249+00:00",
+      "source": "yfinance",
+      "is_index": false
+    },
+    "IDEA": {
+      "bars": 4800,
+      "start": "2007-03-09",
+      "end": "2026-08-19",
+      "years": 19.4,
+      "downloaded": "2026-08-20T02:42:37.955487+00:00",
+      "source": "yfinance",
+      "is_index": false
+    },
+    "PNB": {
+      "bars": 5996,
+      "start": "2002-07-01",
+      "end": "2026-08-19",
+      "years": 24.1,
+      "downloaded": "2026-08-20T02:42:39.304640+00:00",
+      "source": "yfinance",
+      "is_index": false
+    },
+    "BANKBARODA": {
+      "bars": 5994,
+      "start": "2002-07-01",
+      "end": "2026-08-19",
+      "years": 24.1,
+      "downloaded": "2026-08-20T02:42:40.131012+00:00",
+      "source": "yfinance",
+      "is_index": false
+    },
+    "CANBK": {
+      "bars": 5869,
+      "start": "2002-12-23",
+      "end": "2026-08-19",
+      "years": 23.7,
+      "downloaded": "2026-08-20T02:42:40.857465+00:00",
+      "source": "yfinance",
+      "is_index": false
+    },
+    "NMDC": {
+      "bars": 4553,
+      "start": "2008-03-03",
+      "end": "2026-08-19",
+      "years": 18.5,
+      "downloaded": "2026-08-20T02:42:41.790879+00:00",
+      "source": "yfinance",
+      "is_index": false
+    },
+    "SAIL": {
+      "bars": 7692,
+      "start": "1996-01-01",
+      "end": "2026-08-19",
+      "years": 30.6,
+      "downloaded": "2026-08-20T02:42:42.769765+00:00",
+      "source": "yfinance",
+      "is_index": false
+    },
+    "MOTHERSON": {
+      "bars": 5995,
+      "start": "2002-07-01",
+      "end": "2026-08-19",
+      "years": 24.1,
+      "downloaded": "2026-08-20T02:42:43.889814+00:00",
+      "source": "yfinance",
+      "is_index": false
+    },
+    "LUPIN": {
+      "bars": 6205,
+      "start": "2001-09-10",
+      "end": "2026-08-19",
+      "years": 24.9,
+      "downloaded": "2026-08-20T02:42:44.637763+00:00",
+      "source": "yfinance",
+      "is_index": false
+    },
+    "AUROPHARMA": {
+      "bars": 7679,
+      "start": "1996-01-15",
+      "end": "2026-08-19",
+      "years": 30.6,
+      "downloaded": "2026-08-20T02:42:46.478063+00:00",
+      "source": "yfinance",
+      "is_index": false
+    },
+    "GLENMARK": {
+      "bars": 5997,
+      "start": "2002-07-01",
+      "end": "2026-08-19",
+      "years": 24.1,
+      "downloaded": "2026-08-20T02:42:51.631072+00:00",
+      "source": "yfinance",
+      "is_index": false
+    },
+    "PIDILITIND": {
+      "bars": 5993,
+      "start": "2002-07-01",
+      "end": "2026-08-18",
+      "years": 24.1,
+      "downloaded": "2026-08-20T02:42:52.770390+00:00",
+      "source": "yfinance",
+      "is_index": false
+    },
+    "SIEMENS": {
+      "bars": 6906,
+      "start": "1999-01-04",
+      "end": "2026-08-19",
+      "years": 27.6,
+      "downloaded": "2026-08-20T02:42:58.825430+00:00",
+      "source": "yfinance",
+      "is_index": false
+    },
+    "HAVELLS": {
+      "bars": 5995,
+      "start": "2002-07-01",
+      "end": "2026-08-19",
+      "years": 24.1,
+      "downloaded": "2026-08-20T02:42:59.997213+00:00",
+      "source": "yfinance",
+      "is_index": false
+    },
+    "DLF": {
+      "bars": 4720,
+      "start": "2007-07-05",
+      "end": "2026-08-19",
+      "years": 19.1,
+      "downloaded": "2026-08-20T02:43:00.753698+00:00",
+      "source": "yfinance",
+      "is_index": false
+    },
+    "UNITECH": {
+      "bars": 5997,
+      "start": "2002-07-01",
+      "end": "2026-08-19",
+      "years": 24.1,
+      "downloaded": "2026-08-20T02:43:01.762636+00:00",
+      "source": "yfinance",
+      "is_index": false
+    },
+    "SUZLON": {
+      "bars": 5142,
+      "start": "2005-10-19",
+      "end": "2026-08-19",
+      "years": 20.8,
+      "downloaded": "2026-08-20T02:43:02.534074+00:00",
+      "source": "yfinance",
+      "is_index": false
+    },
+    "RCOM": {
+      "bars": 5961,
+      "start": "2002-08-12",
+      "end": "2026-08-18",
+      "years": 24.0,
+      "downloaded": "2026-08-20T02:43:03.742569+00:00",
+      "source": "yfinance",
+      "is_index": false
+    },
+    "RPOWER": {
+      "bars": 4568,
+      "start": "2008-02-11",
+      "end": "2026-08-19",
+      "years": 18.5,
+      "downloaded": "2026-08-20T02:43:04.728410+00:00",
+      "source": "yfinance",
+      "is_index": false
+    }
+  },
+  "created": "2026-08-20T02:41:02.362810+00:00"
+}

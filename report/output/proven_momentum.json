@@ -1,0 +1,228 @@
+{
+  "generated": "2026-08-20T08:56:21.643677",
+  "data": {
+    "symbols": 81,
+    "days": 7693,
+    "start": "1996-01-01",
+    "end": "2026-08-19",
+    "live_today": 67
+  },
+  "params": {
+    "mom_lookback": 252,
+    "mom_skip": 21,
+    "hi52": 252,
+    "n_hold": 10,
+    "cost_bps_per_side": 16.0,
+    "fitted": false
+  },
+  "net": {
+    "cagr": 0.24498869896591002,
+    "sharpe": 1.206564909409604,
+    "max_dd": -0.4271478210966687,
+    "vol": 0.2015498746959044,
+    "sortino": 1.4707673730992843,
+    "years": 23.134839151266256,
+    "total_return": 158.08763882003186,
+    "cost_drag_annual": 0.016233079346312795,
+    "turnover_annual": 8.119693469887103,
+    "excess_cagr_vs_ew": 0.01599899546707717,
+    "start": "2003-07-01"
+  },
+  "gross": {
+    "cagr": 0.2612217783122228,
+    "sharpe": 1.271221161123339,
+    "max_dd": -0.4226881212419219,
+    "vol": 0.2016840789640546,
+    "sortino": 1.5495508424731979,
+    "years": 23.134839151266256,
+    "total_return": 213.68131497824052
+  },
+  "benchmark": {
+    "cagr": 0.22898970349883285,
+    "sharpe": 1.1408853384820943,
+    "max_dd": -0.5717711562927753,
+    "vol": 0.2016329404388681,
+    "sortino": 1.416661863501619,
+    "years": 23.134839151266256,
+    "total_return": 116.94627510500155
+  },
+  "decades": [
+    {
+      "period": "2000-2005",
+      "mom_cagr": 0.7505482809070918,
+      "mom_sharpe": 2.1564225595132074,
+      "mom_maxdd": -0.24130308207903628,
+      "bench_cagr": 0.7254610768504113,
+      "excess_pp": 0.025087204056680523
+    },
+    {
+      "period": "2005-2010",
+      "mom_cagr": 0.4422351720243294,
+      "mom_sharpe": 1.510798300374408,
+      "mom_maxdd": -0.42714782109666827,
+      "bench_cagr": 0.30139060764990777,
+      "excess_pp": 0.1408445643744216
+    },
+    {
+      "period": "2010-2015",
+      "mom_cagr": 0.24918195384696396,
+      "mom_sharpe": 1.6118267262142563,
+      "mom_maxdd": -0.2120523358207851,
+      "bench_cagr": 0.18948132213140623,
+      "excess_pp": 0.05970063171555773
+    },
+    {
+      "period": "2015-2020",
+      "mom_cagr": 0.09891809045445177,
+      "mom_sharpe": 0.6954650989121177,
+      "mom_maxdd": -0.2262601391310317,
+      "bench_cagr": 0.10106532525882983,
+      "excess_pp": -0.002147234804378062
+    },
+    {
+      "period": "2020-2026",
+      "mom_cagr": 0.1314540355903362,
+      "mom_sharpe": 0.7692473815338904,
+      "mom_maxdd": -0.34836977206265707,
+      "bench_cagr": 0.21454073554761321,
+      "excess_pp": -0.08308669995727701
+    }
+  ],
+  "robustness": [
+    {
+      "config": "top  5, 252d mom, regime ON",
+      "cagr": 0.26048016358577586,
+      "sharpe": 1.1145939086777228,
+      "max_dd": -0.47082966388832537
+    },
+    {
+      "config": "top 10, 252d mom, regime ON",
+      "cagr": 0.24498869896591002,
+      "sharpe": 1.206564909409604,
+      "max_dd": -0.4271478210966687
+    },
+    {
+      "config": "top 15, 252d mom, regime ON",
+      "cagr": 0.22526084458286277,
+      "sharpe": 1.2267767081116556,
+      "max_dd": -0.40511279552444024
+    },
+    {
+      "config": "top 20, 252d mom, regime ON",
+      "cagr": 0.19731710163235228,
+      "sharpe": 1.1469956040842362,
+      "max_dd": -0.40418875611643856
+    },
+    {
+      "config": "top 10, 126d mom, regime ON",
+      "cagr": 0.21475131825294147,
+      "sharpe": 1.0797492274216174,
+      "max_dd": -0.36277076157740373
+    },
+    {
+      "config": "top 10, 189d mom, regime ON",
+      "cagr": 0.25151925819251675,
+      "sharpe": 1.2381080270304767,
+      "max_dd": -0.414952194798772
+    },
+    {
+      "config": "top 10, 252d mom, regime ON",
+      "cagr": 0.24498869896591002,
+      "sharpe": 1.206564909409604,
+      "max_dd": -0.4271478210966687
+    },
+    {
+      "config": "top 10, 252d mom, regime OFF",
+      "cagr": 0.2474038905408531,
+      "sharpe": 1.116100844614026,
+      "max_dd": -0.4970758243001402
+    },
+    {
+      "config": "top 10, 252d mom, equal-weight",
+      "cagr": 0.24891754369645436,
+      "sharpe": 1.1924946842352264,
+      "max_dd": -0.43233225449937096
+    }
+  ],
+  "checks": [
+    {
+      "check": "OOS Sharpe > 0.60",
+      "pass": true,
+      "value": "1.21"
+    },
+    {
+      "check": "Beats EW buy-and-hold",
+      "pass": true,
+      "value": "+1.60 pp/yr"
+    },
+    {
+      "check": "Max drawdown < 35%",
+      "pass": false,
+      "value": "-42.7%"
+    },
+    {
+      "check": "Beat benchmark in >=4/6 periods",
+      "pass": false,
+      "value": "3/5"
+    },
+    {
+      "check": "Cost drag < 4 pp/yr",
+      "pass": true,
+      "value": "1.62 pp"
+    }
+  ],
+  "verdict": "NOT DEPLOYABLE",
+  "latest_picks": [
+    {
+      "date": "2026-06-30",
+      "gross": 0.35,
+      "n": 10,
+      "picks": [
+        "HINDALCO",
+        "MOTHERSON",
+        "SAIL",
+        "AUROPHARMA",
+        "SHRIRAMFIN",
+        "ADANIPORTS",
+        "NMDC",
+        "JSWSTEEL",
+        "APOLLOHOSP",
+        "LUPIN"
+      ]
+    },
+    {
+      "date": "2026-07-31",
+      "gross": 1.0,
+      "n": 10,
+      "picks": [
+        "SHRIRAMFIN",
+        "MOTHERSON",
+        "AUROPHARMA",
+        "TITAN",
+        "EICHERMOT",
+        "NESTLEIND",
+        "BAJAJ-AUTO",
+        "ADANIPORTS",
+        "APOLLOHOSP",
+        "BAJFINANCE"
+      ]
+    },
+    {
+      "date": "2026-08-19",
+      "gross": 1.0,
+      "n": 10,
+      "picks": [
+        "SHRIRAMFIN",
+        "MOTHERSON",
+        "AUROPHARMA",
+        "TITAN",
+        "ADANIENT",
+        "NESTLEIND",
+        "ADANIPORTS",
+        "HINDALCO",
+        "DIVISLAB",
+        "JSWSTEEL"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+# ProfitMax — Alerts Module

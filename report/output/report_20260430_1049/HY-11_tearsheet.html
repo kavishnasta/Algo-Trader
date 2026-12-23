@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8">
+<title>HY-11: orb — ProfitMax Tearsheet</title>
+<style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family:'Segoe UI',sans-serif; background:#0f0f23; color:#e0e0e0; padding:30px; }
+    .header { background:linear-gradient(135deg,#1a1a3e,#2d1b69); padding:30px; border-radius:12px; margin-bottom:20px; }
+    .header h1 { font-size:24px; color:#00d4ff; }
+    .header .cat { color:#888; font-size:14px; margin-top:5px; }
+    .metrics { display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:12px; margin-bottom:20px; }
+    .metric { background:#1a1a2e; padding:16px; border-radius:8px; border-left:3px solid #00d4ff; }
+    .metric .label { font-size:11px; color:#888; text-transform:uppercase; }
+    .metric .value { font-size:22px; font-weight:700; margin-top:4px; }
+    .green { color:#2ed573; } .red { color:#ff4757; } .blue { color:#00d4ff; }
+    .section { background:#1a1a2e; padding:20px; border-radius:8px; margin-bottom:16px; }
+    .section h2 { font-size:16px; color:#00d4ff; margin-bottom:12px; }
+    .section img { width:100%%; border-radius:6px; }
+    table { width:100%%; border-collapse:collapse; }
+    td { padding:8px 12px; border-bottom:1px solid #333; }
+    td:first-child { color:#888; } td:last-child { text-align:right; font-weight:600; }
+</style></head><body>
+<div class="header">
+    <h1>HY-11: orb</h1>
+    <div class="cat">Category: HYBRID | SL: 2% | TP: 4%</div>
+</div>
+<div class="metrics">
+    <div class="metric"><div class="label">Total Trades</div><div class="value blue">0</div></div>
+    <div class="metric"><div class="label">Win Rate</div><div class="value red">0.0%</div></div>
+    <div class="metric"><div class="label">Sharpe Ratio</div><div class="value red">0.00</div></div>
+    <div class="metric"><div class="label">Profit Factor</div><div class="value red">0.00</div></div>
+    <div class="metric"><div class="label">Max Drawdown</div><div class="value red">0.00%</div></div>
+    <div class="metric"><div class="label">Avg Return</div><div class="value red">0.00%</div></div>
+    <div class="metric"><div class="label">Total Fees</div><div class="value">₹0</div></div>
+    <div class="metric"><div class="label">SL / TP / Signal Exits</div><div class="value">0 / 0 / 0</div></div>
+</div>
+
+
+
+
+
+        <div class="section">
+            <h2>Walk-Forward Validation</h2>
+            <table>
+                <tr><td>WFE (Sharpe)</td><td class="red">0.000 ✗ FAIL</td></tr>
+                <tr><td>IS Avg Sharpe</td><td>0.000</td></tr>
+                <tr><td>OOS Avg Sharpe</td><td>0.000</td></tr>
+                <tr><td>IS Avg Win Rate</td><td>0.0%</td></tr>
+                <tr><td>OOS Avg Win Rate</td><td>0.0%</td></tr>
+                <tr><td>Valid Windows</td><td>0</td></tr>
+            </table>
+        </div>
+</body></html>

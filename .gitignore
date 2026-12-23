@@ -1,0 +1,52 @@
+﻿# Secrets & Environment
+.env
+*.env
+.env.*
+!.env.example
+
+# Models & Artifacts
+models/
+*.pkl
+*.joblib
+*.onnx
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs & Temp
+logs/
+*.log
+research_tmp/
+_factor_research/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.eggs/
+.venv/
+venv/
+env/
+
+# Node.js & Next.js (Dashboard)
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+
+# Data cache
+data/raw/
+data/cache/
+
+# IDE & OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db

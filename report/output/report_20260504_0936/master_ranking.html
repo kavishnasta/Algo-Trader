@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8">
+<title>ProfitMax Master Ranking</title>
+<style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family:'Segoe UI',sans-serif; background:#0f0f23; color:#e0e0e0; padding:30px; }
+    h1 { color:#00d4ff; margin-bottom:20px; }
+    table { width:100%%; border-collapse:collapse; background:#1a1a2e; border-radius:8px; overflow:hidden; }
+    th { background:#2d1b69; padding:12px 10px; text-align:left; font-size:12px; color:#00d4ff; }
+    td { padding:10px; border-bottom:1px solid #333; font-size:13px; }
+    tr:hover { background:#252545; }
+    .green { color:#2ed573; font-weight:700; } .red { color:#ff4757; font-weight:700; }
+    .note { color:#888; font-size:12px; margin-top:16px; }
+</style></head><body>
+<h1>ProfitMax — Master Strategy Ranking</h1>
+<p class="note">Composite = 40% Sharpe + 30% Win Rate + 20% WFE + 10% Trade Count</p>
+<br>
+<table>
+<tr><th>Code</th><th>Strategy</th><th>Cat</th><th>Trades</th><th>Win%</th>
+<th>Sharpe</th><th>PF</th><th>MaxDD</th><th>Return</th><th>WFE</th>
+<th>MC P(P)</th><th>Score</th><th>Verdict</th></tr>
+<tr>
+            <td>CORE-01</td><td>CORE01_Trend_Pullback</td><td>CORE</td>
+            <td>2917</td><td>38.5%</td>
+            <td>0.09</td><td>1.07</td>
+            <td>-21.01%</td><td>7.14%</td>
+            <td>-0.249</td><td>100.0%</td>
+            <td>0.9090</td>
+            <td class="red">KILL</td>
+        </tr><tr>
+            <td>PA-02</td><td>Volume Breakout</td><td>PA</td>
+            <td>1126</td><td>38.2%</td>
+            <td>0.10</td><td>1.12</td>
+            <td>-15.52%</td><td>5.89%</td>
+            <td>0.000</td><td>100.0%</td>
+            <td>0.8595</td>
+            <td class="red">KILL</td>
+        </tr><tr>
+            <td>HY-10</td><td>VWAP + RSI + Vol</td><td>HYBRID</td>
+            <td>976</td><td>37.5%</td>
+            <td>0.09</td><td>1.13</td>
+            <td>-11.58%</td><td>3.98%</td>
+            <td>0.000</td><td>100.0%</td>
+            <td>0.6910</td>
+            <td class="red">KILL</td>
+        </tr><tr>
+            <td>IN-07</td><td>Supertrend + ADX</td><td>INDICATOR</td>
+            <td>518</td><td>38.4%</td>
+            <td>0.00</td><td>1.07</td>
+            <td>-11.44%</td><td>1.54%</td>
+            <td>0.000</td><td>100.0%</td>
+            <td>0.5479</td>
+            <td class="red">KILL</td>
+        </tr><tr>
+            <td>FACTOR-01</td><td>FACTOR01_Momentum</td><td>FACTOR</td>
+            <td>4383</td><td>37.0%</td>
+            <td>0.02</td><td>1.02</td>
+            <td>-28.26%</td><td>2.90%</td>
+            <td>0.000</td><td>100.0%</td>
+            <td>0.4521</td>
+            <td class="red">KILL</td>
+        </tr><tr>
+            <td>CORE-05</td><td>CORE05_Momentum_Continuation</td><td>CORE</td>
+            <td>2833</td><td>36.9%</td>
+            <td>-0.02</td><td>1.00</td>
+            <td>-23.81%</td><td>-0.18%</td>
+            <td>-2.518</td><td>0.0%</td>
+            <td>0.0599</td>
+            <td class="red">KILL</td>
+        </tr>
+</table>
+<p class="note" style="margin-top:24px;">Gates: Trades≥30, Win≥40%, PF≥1.0 → KEEP for paper trading</p>
+</body></html>

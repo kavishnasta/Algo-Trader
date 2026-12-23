@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8">
+<title>ProfitMax Master Ranking</title>
+<style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family:'Segoe UI',sans-serif; background:#0f0f23; color:#e0e0e0; padding:30px; }
+    h1 { color:#00d4ff; margin-bottom:20px; }
+    table { width:100%%; border-collapse:collapse; background:#1a1a2e; border-radius:8px; overflow:hidden; }
+    th { background:#2d1b69; padding:12px 10px; text-align:left; font-size:12px; color:#00d4ff; }
+    td { padding:10px; border-bottom:1px solid #333; font-size:13px; }
+    tr:hover { background:#252545; }
+    .green { color:#2ed573; font-weight:700; } .red { color:#ff4757; font-weight:700; }
+    .note { color:#888; font-size:12px; margin-top:16px; }
+</style></head><body>
+<h1>ProfitMax — Master Strategy Ranking</h1>
+<p class="note">Composite = 40% Sharpe + 30% Win Rate + 20% WFE + 10% Trade Count</p>
+<br>
+<table>
+<tr><th>Code</th><th>Strategy</th><th>Cat</th><th>Trades</th><th>Win%</th>
+<th>Sharpe</th><th>PF</th><th>MaxDD</th><th>Return</th><th>WFE</th>
+<th>MC P(P)</th><th>Score</th><th>Verdict</th></tr>
+<tr>
+            <td>HY-13</td><td>Pivot + RSI + Vol</td><td>HYBRID</td>
+            <td>1</td><td>100.0%</td>
+            <td>1.01</td><td>1931911.28</td>
+            <td>0.00%</td><td>1.93%</td>
+            <td>0.000</td><td>0.0%</td>
+            <td>0.9000</td>
+            <td class="red">KILL</td>
+        </tr><tr>
+            <td>HY-10</td><td>VWAP + RSI + Vol</td><td>HYBRID</td>
+            <td>119</td><td>39.5%</td>
+            <td>-0.00</td><td>937581.45</td>
+            <td>-2.51%</td><td>1.10%</td>
+            <td>0.000</td><td>100.0%</td>
+            <td>0.4194</td>
+            <td class="red">KILL</td>
+        </tr><tr>
+            <td>IN-09</td><td>Stochastic + EMA</td><td>INDICATOR</td>
+            <td>79</td><td>44.3%</td>
+            <td>-0.08</td><td>949574.68</td>
+            <td>-1.97%</td><td>0.29%</td>
+            <td>0.000</td><td>100.0%</td>
+            <td>0.4139</td>
+            <td class="green">KEEP</td>
+        </tr><tr>
+            <td>HY-11</td><td>Ichimoku + MACD</td><td>HYBRID</td>
+            <td>157</td><td>34.4%</td>
+            <td>-0.01</td><td>960854.73</td>
+            <td>-3.28%</td><td>1.07%</td>
+            <td>0.000</td><td>100.0%</td>
+            <td>0.4008</td>
+            <td class="red">KILL</td>
+        </tr><tr>
+            <td>PA-03</td><td>S/R Bounce</td><td>PA</td>
+            <td>31</td><td>41.9%</td>
+            <td>-0.09</td><td>1082227.86</td>
+            <td>-1.48%</td><td>0.85%</td>
+            <td>0.000</td><td>100.0%</td>
+            <td>0.3966</td>
+            <td class="green">KEEP</td>
+        </tr><tr>
+            <td>VO-14</td><td>ATR Channel Breakout</td><td>VOLATILITY</td>
+            <td>240</td><td>34.2%</td>
+            <td>-0.23</td><td>416507.40</td>
+            <td>-4.96%</td><td>-0.57%</td>
+            <td>0.000</td><td>0.0%</td>
+            <td>0.3538</td>
+            <td class="red">KILL</td>
+        </tr><tr>
+            <td>IN-08</td><td>BB Squeeze Breakout</td><td>INDICATOR</td>
+            <td>290</td><td>32.8%</td>
+            <td>-0.23</td><td>1.13</td>
+            <td>-5.71%</td><td>0.05%</td>
+            <td>0.000</td><td>100.0%</td>
+            <td>0.3537</td>
+            <td class="red">KILL</td>
+        </tr><tr>
+            <td>PA-01</td><td>MTF EMA Alignment</td><td>PA</td>
+            <td>915</td><td>29.3%</td>
+            <td>-0.44</td><td>0.85</td>
+            <td>-9.71%</td><td>-1.48%</td>
+            <td>-0.269</td><td>0.0%</td>
+            <td>0.3377</td>
+            <td class="red">KILL</td>
+        </tr><tr>
+            <td>IN-07</td><td>Supertrend + ADX</td><td>INDICATOR</td>
+            <td>123</td><td>34.1%</td>
+            <td>-0.28</td><td>632265.59</td>
+            <td>-3.93%</td><td>-0.37%</td>
+            <td>0.000</td><td>0.0%</td>
+            <td>0.3280</td>
+            <td class="red">KILL</td>
+        </tr><tr>
+            <td>PA-05</td><td>Engulfing + Trend</td><td>PA</td>
+            <td>264</td><td>32.6%</td>
+            <td>-0.42</td><td>84785.03</td>
+            <td>-4.31%</td><td>-1.08%</td>
+            <td>0.000</td><td>0.0%</td>
+            <td>0.3023</td>
+            <td class="red">KILL</td>
+        </tr><tr>
+            <td>PA-02</td><td>Volume Breakout</td><td>PA</td>
+            <td>107</td><td>29.9%</td>
+            <td>-0.37</td><td>1206281.34</td>
+            <td>-4.08%</td><td>-0.73%</td>
+            <td>0.000</td><td>0.0%</td>
+            <td>0.2870</td>
+            <td class="red">KILL</td>
+        </tr><tr>
+            <td>PA-04</td><td>Inside Bar Breakout</td><td>PA</td>
+            <td>456</td><td>27.9%</td>
+            <td>-0.58</td><td>0.90</td>
+            <td>-5.82%</td><td>-2.71%</td>
+            <td>0.000</td><td>0.0%</td>
+            <td>0.2644</td>
+            <td class="red">KILL</td>
+        </tr><tr>
+            <td>IN-06</td><td>RSI + MACD</td><td>INDICATOR</td>
+            <td>122</td><td>27.0%</td>
+            <td>-0.43</td><td>414120.47</td>
+            <td>-4.26%</td><td>-1.48%</td>
+            <td>0.000</td><td>0.0%</td>
+            <td>0.2621</td>
+            <td class="red">KILL</td>
+        </tr><tr>
+            <td>VO-15</td><td>Keltner + BB Squeeze</td><td>VOLATILITY</td>
+            <td>66</td><td>24.2%</td>
+            <td>-0.56</td><td>786367.86</td>
+            <td>-2.51%</td><td>-0.78%</td>
+            <td>0.000</td><td>0.0%</td>
+            <td>0.2121</td>
+            <td class="red">KILL</td>
+        </tr><tr>
+            <td>HY-12</td><td>EMA Ribbon + ATR</td><td>HYBRID</td>
+            <td>801</td><td>29.8%</td>
+            <td>-0.38</td><td>0.93</td>
+            <td>-9.95%</td><td>-1.07%</td>
+            <td>-3.041</td><td>0.0%</td>
+            <td>0.1600</td>
+            <td class="red">KILL</td>
+        </tr>
+</table>
+<p class="note" style="margin-top:24px;">Gates: Trades≥30, Win≥40%, PF≥1.0 → KEEP for paper trading</p>
+</body></html>

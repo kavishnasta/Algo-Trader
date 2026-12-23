@@ -1,0 +1,345 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: var(--font-sans), "Plus Jakarta Sans", "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: var(--font-mono), "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-heading: var(--font-heading), "Space Grotesk", "Plus Jakarta Sans", sans-serif;
+}
+
+/* ── Light Mode Root Defaults ── */
+:root {
+  --bg-primary: #f8fafc;
+  --bg-secondary: #ffffff;
+  --bg-card: #ffffff;
+  --bg-hover: #f1f5f9;
+  --bg-accent: #f8fafc;
+  --text-primary: #0f172a;
+  --text-secondary: #1e293b;
+  --text-muted: #64748b;
+  --border-subtle: #e2e8f0;
+  --border-active: #cbd5e1;
+  --profit: #059669;
+  --profit-light: #10b981;
+  --loss: #dc2626;
+  --loss-light: #ef4444;
+  --accent-amber: #d97706;
+  --accent-cyan: #0891b2;
+  --accent-blue: #2563eb;
+  --accent-purple: #7c3aed;
+  --glass-bg: #ffffff;
+  --glass-border: #e2e8f0;
+  --glass-shadow: 0 1px 3px rgba(0, 0, 0, 0.05), 0 4px 12px -2px rgba(0, 0, 0, 0.05);
+}
+
+/* ── Dark Mode Overrides (True Pitch Deep Carbon / OLED Black) ── */
+.dark, :root.dark, html.dark {
+  --bg-primary: #09090b;
+  --bg-secondary: #0c0c0e;
+  --bg-card: #121216;
+  --bg-hover: #18181d;
+  --bg-accent: #15151a;
+  --text-primary: #fafafa;
+  --text-secondary: #e4e4e7;
+  --text-muted: #a1a1aa;
+  --border-subtle: #27272a;
+  --border-active: #3f3f46;
+  --profit: #10b981;
+  --profit-light: #34d399;
+  --loss: #ef4444;
+  --loss-light: #f87171;
+  --accent-amber: #f59e0b;
+  --accent-cyan: #06b6d4;
+  --accent-blue: #3b82f6;
+  --accent-purple: #8b5cf6;
+  --glass-bg: #121216;
+  --glass-border: #27272a;
+  --glass-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.5);
+}
+
+/* ── Scrollbars ── */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(150, 150, 150, 0.25) transparent;
+}
+
+*::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+*::-webkit-scrollbar-thumb {
+  background: rgba(150, 150, 150, 0.25);
+  border-radius: 4px;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background: rgba(150, 150, 150, 0.4);
+}
+
+/* ── Body ── */
+body {
+  font-family: var(--font-sans), "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  min-height: 100vh;
+  overflow-x: hidden;
+  letter-spacing: -0.015em;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ── Heading Typography ── */
+h1, h2, h3, h4, .font-heading {
+  font-family: var(--font-heading), "Space Grotesk", "Plus Jakarta Sans", sans-serif;
+  letter-spacing: -0.035em;
+  font-weight: 700;
+}
+
+/* ── Glass Card ── */
+.glass-card {
+  background-color: var(--glass-bg);
+  border-color: var(--glass-border);
+  box-shadow: var(--glass-shadow);
+  border-radius: 0.875rem;
+  border-width: 1px;
+  border-style: solid;
+  transition: all 0.15s ease;
+}
+
+/* ── Stat Numbers (Monospace Tabular in JetBrains Mono) ── */
+.stat-number, .font-mono {
+  font-family: var(--font-mono), "JetBrains Mono", ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.025em;
+}
+
+/* ── Ticker Animation ── */
+@keyframes ticker {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.ticker-track {
+  display: flex;
+  width: max-content;
+  animation: ticker 35s linear infinite;
+}
+
+.ticker-track:hover {
+  animation-play-state: paused;
+}
+
+/* ── Animations ── */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.2s ease forwards;
+}
+
+/* Shimmer placeholder */
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.shimmer {
+  background: linear-gradient(
+    90deg,
+    rgba(150, 150, 150, 0.05) 25%,
+    rgba(150, 150, 150, 0.12) 50%,
+    rgba(150, 150, 150, 0.05) 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+}
+
+/* ── Navigation Links ── */
+.sidebar-link {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.55rem 0.75rem;
+  border-radius: 0.625rem;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  transition: all 0.12s ease;
+  color: var(--text-muted);
+  border: 1px solid transparent;
+}
+
+.sidebar-link:hover {
+  color: var(--text-primary);
+  background-color: var(--bg-hover);
+  border-color: var(--border-subtle);
+}
+
+.sidebar-link.active {
+  color: #ffffff !important;
+  background-color: #18181b !important;
+  border-color: #27272a !important;
+  font-weight: 600;
+}
+
+html.dark .sidebar-link.active {
+  color: #ffffff !important;
+  background-color: #222228 !important;
+  border-color: #3f3f46 !important;
+}
+
+/* ── Modern Table Styling ── */
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.data-table thead th {
+  font-size: 0.6875rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid var(--border-subtle);
+  text-align: left;
+  background: var(--bg-card);
+}
+
+.data-table tbody td {
+  font-size: 0.8125rem;
+  padding: 0.625rem 1rem;
+  border-bottom: 1px solid var(--border-subtle);
+  color: var(--text-secondary);
+}
+
+.data-table tbody tr:hover td {
+  background-color: var(--bg-hover);
+}
+
+.data-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* ── Primary Button ── */
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  background-color: #10b981;
+  color: #000000;
+  border-radius: 0.625rem;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.btn-primary:hover {
+  background-color: #34d399;
+}
+
+/* ── Secondary Button ── */
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  background-color: var(--bg-hover);
+  color: var(--text-primary);
+  border-radius: 0.625rem;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  border: 1px solid var(--border-subtle);
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.btn-secondary:hover {
+  background-color: var(--bg-card);
+  border-color: var(--border-active);
+}
+
+/* ── Dark Mode Select/Option Fix ── */
+select {
+  color-scheme: dark;
+}
+
+.dark select,
+html.dark select {
+  background-color: var(--bg-hover);
+  color: var(--text-primary);
+}
+
+.dark select option,
+html.dark select option {
+  background-color: #1a1a1e;
+  color: #fafafa;
+}
+
+/* ── Slide-Up Animation ── */
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-slide-up {
+  animation: slideUp 0.25s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* ── Checkbox Custom ── */
+.strategy-checkbox {
+  appearance: none;
+  width: 1rem;
+  height: 1rem;
+  border-radius: 0.25rem;
+  border: 1.5px solid var(--border-active);
+  background-color: transparent;
+  cursor: pointer;
+  position: relative;
+  transition: all 0.12s ease;
+  flex-shrink: 0;
+}
+
+.strategy-checkbox:checked {
+  background-color: #10b981;
+  border-color: #10b981;
+}
+
+.strategy-checkbox:checked::after {
+  content: '✓';
+  position: absolute;
+  top: -1px;
+  left: 2px;
+  font-size: 10px;
+  font-weight: 900;
+  color: #000;
+}
+
+/* ── Slide-In Left Animation for Live Trade Toasts ── */
+@keyframes slideInLeft {
+  from { opacity: 0; transform: translateX(-100%) scale(0.95); }
+  to { opacity: 1; transform: translateX(0) scale(1); }
+}
+
+@keyframes slideOutLeft {
+  from { opacity: 1; transform: translateX(0) scale(1); }
+  to { opacity: 0; transform: translateX(-100%) scale(0.95); }
+}
+
+.animate-slide-in-left {
+  animation: slideInLeft 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-slide-out-left {
+  animation: slideOutLeft 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}

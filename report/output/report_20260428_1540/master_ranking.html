@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8">
+<title>ProfitMax Master Ranking</title>
+<style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family:'Segoe UI',sans-serif; background:#0f0f23; color:#e0e0e0; padding:30px; }
+    h1 { color:#00d4ff; margin-bottom:20px; }
+    table { width:100%%; border-collapse:collapse; background:#1a1a2e; border-radius:8px; overflow:hidden; }
+    th { background:#2d1b69; padding:12px 10px; text-align:left; font-size:12px; color:#00d4ff; }
+    td { padding:10px; border-bottom:1px solid #333; font-size:13px; }
+    tr:hover { background:#252545; }
+    .green { color:#2ed573; font-weight:700; } .red { color:#ff4757; font-weight:700; }
+    .note { color:#888; font-size:12px; margin-top:16px; }
+</style></head><body>
+<h1>ProfitMax — Master Strategy Ranking</h1>
+<p class="note">Composite = 40% Sharpe + 30% Win Rate + 20% WFE + 10% Trade Count</p>
+<br>
+<table>
+<tr><th>Code</th><th>Strategy</th><th>Cat</th><th>Trades</th><th>Win%</th>
+<th>Sharpe</th><th>PF</th><th>MaxDD</th><th>Return</th><th>WFE</th>
+<th>MC P(P)</th><th>Score</th><th>Verdict</th></tr>
+<tr>
+            <td>HY-10</td><td>VWAP + RSI + Vol</td><td>HYBRID</td>
+            <td>20</td><td>40.0%</td>
+            <td>0.17</td><td>488579.78</td>
+            <td>-2.21%</td><td>1.65%</td>
+            <td>0.000</td><td>100.0%</td>
+            <td>0.7742</td>
+            <td class="red">KILL</td>
+        </tr><tr>
+            <td>PA-02</td><td>Volume Breakout</td><td>PA</td>
+            <td>13</td><td>46.2%</td>
+            <td>0.04</td><td>3377787.02</td>
+            <td>-2.90%</td><td>2.02%</td>
+            <td>0.000</td><td>100.0%</td>
+            <td>0.7688</td>
+            <td class="red">KILL</td>
+        </tr><tr>
+            <td>IN-09</td><td>Stochastic + EMA</td><td>INDICATOR</td>
+            <td>16</td><td>43.8%</td>
+            <td>0.03</td><td>331196.47</td>
+            <td>-1.71%</td><td>-0.42%</td>
+            <td>0.000</td><td>0.0%</td>
+            <td>0.7523</td>
+            <td class="red">KILL</td>
+        </tr><tr>
+            <td>PA-03</td><td>S/R Bounce</td><td>PA</td>
+            <td>12</td><td>41.7%</td>
+            <td>-0.06</td><td>487288.89</td>
+            <td>-1.57%</td><td>0.85%</td>
+            <td>0.000</td><td>100.0%</td>
+            <td>0.7076</td>
+            <td class="red">KILL</td>
+        </tr><tr>
+            <td>VO-14</td><td>ATR Channel Breakout</td><td>VOLATILITY</td>
+            <td>45</td><td>26.7%</td>
+            <td>-0.59</td><td>1.62</td>
+            <td>-5.08%</td><td>-1.25%</td>
+            <td>0.000</td><td>0.0%</td>
+            <td>0.4685</td>
+            <td class="red">KILL</td>
+        </tr><tr>
+            <td>IN-07</td><td>Supertrend + ADX</td><td>INDICATOR</td>
+            <td>25</td><td>28.0%</td>
+            <td>-0.60</td><td>1039767.46</td>
+            <td>-4.20%</td><td>-1.98%</td>
+            <td>0.000</td><td>0.0%</td>
+            <td>0.4593</td>
+            <td class="red">KILL</td>
+        </tr><tr>
+            <td>IN-08</td><td>BB Squeeze Breakout</td><td>INDICATOR</td>
+            <td>55</td><td>27.3%</td>
+            <td>-0.68</td><td>0.92</td>
+            <td>-6.27%</td><td>-1.70%</td>
+            <td>0.000</td><td>0.0%</td>
+            <td>0.4515</td>
+            <td class="red">KILL</td>
+        </tr><tr>
+            <td>HY-13</td><td>Pivot + RSI + Vol</td><td>HYBRID</td>
+            <td>0</td><td>0.0%</td>
+            <td>0.00</td><td>0.00</td>
+            <td>0.00%</td><td>0.00%</td>
+            <td>0.000</td><td>0.0%</td>
+            <td>0.4469</td>
+            <td class="red">KILL</td>
+        </tr><tr>
+            <td>PA-05</td><td>Engulfing + Trend</td><td>PA</td>
+            <td>45</td><td>26.7%</td>
+            <td>-0.66</td><td>1.79</td>
+            <td>-3.48%</td><td>-1.54%</td>
+            <td>0.000</td><td>0.0%</td>
+            <td>0.4466</td>
+            <td class="red">KILL</td>
+        </tr><tr>
+            <td>HY-12</td><td>EMA Ribbon + ATR</td><td>HYBRID</td>
+            <td>126</td><td>25.4%</td>
+            <td>-0.89</td><td>0.83</td>
+            <td>-9.11%</td><td>-2.24%</td>
+            <td>0.000</td><td>0.0%</td>
+            <td>0.4250</td>
+            <td class="red">KILL</td>
+        </tr><tr>
+            <td>PA-04</td><td>Inside Bar Breakout</td><td>PA</td>
+            <td>80</td><td>23.8%</td>
+            <td>-0.86</td><td>0.64</td>
+            <td>-5.23%</td><td>-3.09%</td>
+            <td>0.000</td><td>0.0%</td>
+            <td>0.3906</td>
+            <td class="red">KILL</td>
+        </tr><tr>
+            <td>HY-11</td><td>Ichimoku + MACD</td><td>HYBRID</td>
+            <td>20</td><td>20.0%</td>
+            <td>-0.66</td><td>490218.75</td>
+            <td>-2.89%</td><td>-1.44%</td>
+            <td>0.000</td><td>0.0%</td>
+            <td>0.3850</td>
+            <td class="red">KILL</td>
+        </tr><tr>
+            <td>PA-01</td><td>MTF EMA Alignment</td><td>PA</td>
+            <td>138</td><td>21.7%</td>
+            <td>-1.11</td><td>0.60</td>
+            <td>-8.90%</td><td>-3.96%</td>
+            <td>0.000</td><td>0.0%</td>
+            <td>0.3409</td>
+            <td class="red">KILL</td>
+        </tr><tr>
+            <td>VO-15</td><td>Keltner + BB Squeeze</td><td>VOLATILITY</td>
+            <td>12</td><td>16.7%</td>
+            <td>-0.78</td><td>551067.34</td>
+            <td>-2.29%</td><td>-1.62%</td>
+            <td>0.000</td><td>0.0%</td>
+            <td>0.3203</td>
+            <td class="red">KILL</td>
+        </tr><tr>
+            <td>IN-06</td><td>RSI + MACD</td><td>INDICATOR</td>
+            <td>36</td><td>16.7%</td>
+            <td>-0.96</td><td>0.35</td>
+            <td>-5.50%</td><td>-3.72%</td>
+            <td>0.000</td><td>0.0%</td>
+            <td>0.2814</td>
+            <td class="red">KILL</td>
+        </tr>
+</table>
+<p class="note" style="margin-top:24px;">Gates: Trades≥30, Win≥40%, PF≥1.0 → KEEP for paper trading</p>
+</body></html>

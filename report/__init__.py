@@ -1,0 +1,1 @@
+# ProfitMax Research - Report Module
